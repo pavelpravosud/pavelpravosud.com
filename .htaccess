@@ -1,0 +1,11 @@
+# pavelpravosud.com · © 2026 Pavel Pravosud. All rights reserved.
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://www.%1%{REQUEST_URI} [L,R=301]
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType video/mp4 "access plus 30 days"
+ExpiresByType image/jpeg "access plus 30 days"
+</IfModule>
