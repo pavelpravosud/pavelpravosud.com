@@ -243,6 +243,82 @@ img{display:block;max-width:100%}a{color:inherit}
 .mark{width:30px;height:30px;flex:none;display:block}.logo{display:flex;align-items:center;gap:10px}
 .scr:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,11,18,.62) 0%,rgba(8,11,18,.38) 38%,rgba(8,11,18,0) 62%);pointer-events:none;z-index:3}.scr:after{content:"";position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(rgba(8,11,18,.72),rgba(8,11,18,0));pointer-events:none;z-index:3}.pp{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(8,11,18,.45);color:#fff;cursor:pointer;margin-left:12px;vertical-align:middle;flex:none}.pp:hover{background:rgba(255,255,255,.14)}.pp svg{width:14px;height:14px;fill:currentColor}.pp .i-play{display:none}.pp[aria-pressed="true"] .i-play{display:block}.pp[aria-pressed="true"] .i-pause{display:none}.credits .row{display:flex;align-items:center;justify-content:flex-end}
 .views.held .tp i{animation-play-state:paused}
+
+.gd,.qd{background:#0b1222;color:#e6e9f0;border:1px solid #23304b;border-radius:20px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.55);font-size:15px}
+.gd-head,.qd-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #1d2943;background:#0e172b}
+.gd-head .dot,.qd-head .dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.15)}
+.gd-head b,.qd-head b{font-weight:600;letter-spacing:.02em}
+.gd-dec{margin-left:auto;font:600 12px "JetBrains Mono",monospace;letter-spacing:.1em;padding:6px 10px;border-radius:6px;background:#1f2a44;color:#c9d0de}
+.gd-dec.modify{background:#3b2f12;color:#f3d27a}.gd-dec.block{background:#3a1820;color:#ff9aa8}.gd-dec.unsafe{background:#5b1121;color:#fff}
+.gd-body{display:grid;grid-template-columns:minmax(220px,.8fr) 1.4fr;gap:0}
+.gd-tg{display:flex;flex-direction:column;gap:4px;padding:16px;border-right:1px solid #1d2943}
+.gd-tg label{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;padding:10px;border-radius:12px;cursor:pointer}
+.gd-tg label:hover{background:#121d35}
+.gd-tg input{position:absolute;opacity:0;pointer-events:none}
+.gd-tg .sw{grid-row:span 1;width:42px;height:24px;border-radius:999px;background:#2a3550;position:relative;transition:background .25s}
+.gd-tg .sw:after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .25s}
+.gd-tg input:checked+.sw{background:#c9a45c}.gd-tg input:checked+.sw:after{transform:translateX(18px)}
+.gd-tg input:focus-visible+.sw{outline:2px solid #e2c27e;outline-offset:3px}
+.gd-tg b{display:block;font-weight:600;font-size:15px}.gd-tg i{display:block;font-style:normal;color:#93a0b8;font-size:13px;margin-top:2px}
+.gd-io{padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.gd-pane{background:#0f1a31;border:1px solid #1f2b47;border-radius:12px;padding:12px 14px}
+.gd-pane small,.qd small{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#8ea0c0;margin-bottom:6px}
+.gd-pane p{margin:0;line-height:1.6;font:400 14.5px/1.65 "JetBrains Mono",monospace;color:#d6dbe6;word-break:break-word}
+.gd-in u{text-decoration:none;background:rgba(255,120,140,.16);color:#ffb3bf;border-radius:4px;padding:0 3px}
+.gd-out mark{background:rgba(201,164,92,.2);color:#f3d27a;border-radius:4px;padding:0 3px;transition:all .3s}.gd-out mark.bad{background:rgba(255,120,140,.2);color:#ff9aa8}
+.gd-out s{text-decoration:none;background:#5b1121;color:#fff;border-radius:4px;padding:0 3px}
+.gd-arrow{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0;letter-spacing:.06em}
+.gd-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;min-height:150px}
+.gd-log li{display:grid;grid-template-columns:86px 70px 1fr;gap:10px;align-items:baseline;font-size:13.5px;color:#c9d0de}
+.gd-log code{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}.gd-log b{font:600 12px "JetBrains Mono",monospace}
+.gd-log .modify b{color:#f3d27a}.gd-log .block b{color:#ff9aa8}.gd-log .leak b{color:#fff;background:#8a1a2e;border-radius:4px;padding:1px 5px}
+.qd-target{margin-left:auto;font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}
+.qd-tabs{display:flex;gap:6px;padding:12px 14px 0;flex-wrap:wrap}
+.qd-tabs button{all:unset;cursor:pointer;padding:9px 14px;border-radius:999px;font-size:14px;color:#c9d0de;border:1px solid #23304b}
+.qd-tabs button[aria-selected="true"]{background:#c9a45c;color:#121418;border-color:#c9a45c}.qd-tabs button:focus-visible{outline:2px solid #e2c27e;outline-offset:2px}
+.qd-tabs em{font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-left:6px;background:#22304d;color:#e2c27e;padding:2px 6px;border-radius:4px}
+.qd-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:18px;padding:16px 18px 18px}
+.qd .mt{margin-top:14px}
+.qd-modes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.qd-modes li{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#0f1a31;border:1px solid #1f2b47;border-radius:10px;padding:9px 12px;font-size:14px}
+.qd-modes b{font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;padding:4px 7px;border-radius:5px;white-space:nowrap}
+.m-run{background:#12341f;color:#7ee2a0}.m-plan{background:#1f2a44;color:#b6c4e4}.m-roe{background:#3b2f12;color:#f3d27a}.m-never{background:#3a1820;color:#ff9aa8}.m-next{background:#22304d;color:#e2c27e}
+.qd-pil{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.qd-pil li{position:relative;display:flex;gap:8px;align-items:center;font-size:13.5px;padding:7px 10px;border-radius:9px;background:#0f1a31;overflow:hidden}
+.qd-pil span{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}
+.qd-pil i{position:absolute;left:0;bottom:0;height:2px;width:100%;background:#4ade80;transform-origin:0 50%;transform:scaleX(0)}
+.qd.run .qd-pil i{animation:qfill .9s var(--d) cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes qfill{to{transform:scaleX(1)}}
+.qd-find{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.qd-find li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;background:#0f1a31;border:1px solid #1f2b47;border-left:3px solid #4b5670;border-radius:10px;padding:10px 12px;font-size:14px}
+.qd-find code{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}.qd-find b{font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.qd-find em{grid-column:2/4;font-style:normal;font-size:12.5px;color:#8ea0c0}
+.sev-critical{border-left-color:#ff5c7a!important}.sev-critical b{color:#ff9aa8}.sev-high{border-left-color:#f59e0b!important}.sev-high b{color:#f3d27a}
+.sev-medium{border-left-color:#60a5fa!important}.sev-medium b{color:#9cc4ff}.sev-low b{color:#93a0b8}
+.qd-verdict{margin-top:10px;display:flex;gap:12px;align-items:center;background:#3a1820;border:1px solid #5b1f2c;border-radius:12px;padding:12px 14px}
+.qd-verdict b{font:700 15px "JetBrains Mono",monospace;color:#fff;background:#b4233f;border-radius:6px;padding:5px 9px;letter-spacing:.06em;white-space:nowrap;flex:none}
+.qd-verdict span{font-size:14px;color:#f1d4da}
+.qd.is-pr .qd-find,.qd.is-pr .qd-verdict{opacity:.35}
+@media(max-width:860px){.gd-body{grid-template-columns:1fr}.gd-tg{border-right:0;border-bottom:1px solid #1d2943}.qd-grid{grid-template-columns:1fr}.gd-log li{grid-template-columns:76px 62px 1fr}}
+@media(prefers-reduced-motion:reduce){.qd.run .qd-pil i{animation:none;transform:none}}
+
+.trust{background:#08101f;color:#fff;padding:clamp(70px,9vw,120px) 0}
+.trust h2{color:#fff}.trust h2 em{color:#e2c27e}.trust .sub{color:#c3cad8;max-width:74ch}
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px;align-items:start}
+.tcol{display:flex;flex-direction:column;gap:12px;min-width:0}
+.tlabel b{font:600 22px "Cinzel",serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;display:block}.tlabel span{color:#93a0b8;font-size:15px}
+.tmore{color:#e2c27e;text-decoration:none;font-weight:500;display:inline-block;padding:10px 0}.tmore:after{content:" \2192"}.tmore:hover{text-decoration:underline}
+.trust .gd-body{grid-template-columns:1fr}.trust .gd-tg{display:grid;grid-template-columns:1fr 1fr;border-right:0;border-bottom:1px solid #1d2943}
+.trust .qd-grid{grid-template-columns:1fr}
+.tfor{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.tfor article{background:#0e172b;border:1px solid #23304b;border-radius:18px;padding:22px 24px}
+.tfor small{font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#e2c27e}
+.tfor b{display:block;font:600 20px/1.3 "Cinzel",serif;letter-spacing:.03em;margin:8px 0 10px}
+.tfor ul{margin:0;padding-left:18px;color:#c9d0de;line-height:1.7}
+.tcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.trust .btn.ink{color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.55);box-shadow:none}
+@media(max-width:1060px){.trust-grid,.tfor{grid-template-columns:1fr}}
+@media(max-width:560px){.trust .gd-tg{grid-template-columns:1fr}}
+
 </style>
 <!--seo--><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="theme-color" content="#0f1d33"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta property="og:site_name" content="Pavel Pravosud"><meta property="og:image" content="https://www.pavelpravosud.com/assets/og.jpg"><meta property="og:image:alt" content="Pavel Pravosud · AI products, agents and the team to run them"><meta property="og:locale" content="en_US"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pavel Pravosud · AI products, agents and the team to run them"><meta name="twitter:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta name="twitter:image" content="https://www.pavelpravosud.com/assets/og.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://www.pavelpravosud.com/#pavel", "name": "Pavel Pravosud", "url": "https://www.pavelpravosud.com/", "image": "https://www.pavelpravosud.com/assets/og.jpg", "jobTitle": "AI product leader and founder", "description": "Designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI.", "sameAs": ["https://www.linkedin.com/in/pavel-pravosud", "https://www.youtube.com/@PavelPravosud", "https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g", "https://music.apple.com/us/artist/pavel-pravosud/6822863177", "https://github.com/pavelpravosud", "https://www.instagram.com/pavel.pravosud/"], "knowsAbout": ["AI transformation", "AI agents", "Claude plugins", "Agentic Operating System", "Product management", "Marketing automation"]}, {"@type": "WebSite", "@id": "https://www.pavelpravosud.com/#site", "url": "https://www.pavelpravosud.com/", "name": "Pavel Pravosud", "publisher": {"@id": "https://www.pavelpravosud.com/#pavel"}, "inLanguage": "en"}, {"@type": "ProfessionalService", "name": "Pavel Pravosud · AI transformation", "url": "https://www.pavelpravosud.com/#services", "provider": {"@id": "https://www.pavelpravosud.com/#pavel"}, "serviceType": ["AI transformation and adoption", "Corporate Agentic Operating System", "AI product build"], "areaServed": "Worldwide"}, {"@type": "EducationalOrganization", "name": "Stravenford Academy", "url": "https://www.skool.com/stravenford-academy-6569", "founder": {"@id": "https://www.pavelpravosud.com/#pavel"}}]}</script><!--/seo-->
 <link rel="stylesheet" href="assets/js/wb-moves.css">
@@ -252,7 +328,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 1 LIVE BUILD -->
 <section class="hero h1" id="h1" aria-label="Hero view: Live build">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="grid">
     <div>
       <span class="tag"><b></b>Head of AI Product · building right now</span>
@@ -277,7 +353,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 2 ORBIT -->
 <section class="hero h2" id="h2" aria-label="Hero view: Orbit">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="ring" aria-hidden="true"><div class="rot" id="rot"></div></div>
   <canvas id="cv" aria-label="Pavel Pravosud, written in particles"></canvas>
   <div class="front">
@@ -291,7 +367,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 3 AGENT ROOM -->
 <section class="hero h3" id="h3" aria-label="Hero view: Agent room">
-  <nav class="nav" style="font-family:Space Grotesk"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav" style="font-family:Space Grotesk"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="grid">
     <div>
       <span class="eyebrow">LIVE · THE TEAM BEHIND EVERY LAUNCH</span>
@@ -309,7 +385,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 4 PREMIERE -->
 <section class="hero h4 on" id="h4" aria-label="Hero view: Premiere">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="scr" id="scr"><video muted playsinline preload="auto"></video><video muted playsinline preload="none"></video><div class="flashc" id="flashc"></div></div>
   <div class="scrim"></div><div class="grain"></div><div class="leak"></div>
   <div class="inner">
@@ -333,7 +409,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 
 <div class="pg" id="pg">
-  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
+  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
   <div class="strip" aria-hidden="true"><div class="track" id="strip"></div></div>
 
   <section class="wipe" id="work">
@@ -355,6 +431,47 @@ img{display:block;max-width:100%}a{color:inherit}
     </div>
   </section>
 
+  <section class="trust" id="trust" data-wb-nav-dark>
+    <div class="wrap">
+      <h2 data-wb-split>The trust layer for AI. <em>Guardrails on every call, QA before every release.</em></h2>
+      <p class="sub">Two engines I built for companies that want AI in production without the headlines. Maestrola Guardrails keeps every prompt, tool call and line of generated code inside policy. The QA and Security Engine tests your web or AI app against 720+ cases and gives the board a plain go or no-go. Try both below.</p>
+      <div class="trust-grid">
+        <div class="tcol"><div class="tlabel"><b>Guardrails</b><span>Switch a control off and watch what leaks.</span></div><div class="gd" data-gd>
+  <div class="gd-head"><span class="dot"></span><b>Guardrails console</b><span class="gd-dec" data-gd-dec>ALLOW</span></div>
+  <div class="gd-body">
+    <div class="gd-tg" role="group" aria-label="Guardrails controls">
+      <label><input type="checkbox" data-k="shield" checked><span class="sw"></span><span><b>Privacy Shield</b><i>emails, IDs, cards to tokens</i></span></label>
+      <label><input type="checkbox" data-k="ner" checked><span class="sw"></span><span><b>Strict mode</b><i>names found by a small model</i></span></label>
+      <label><input type="checkbox" data-k="pci" checked><span class="sw"></span><span><b>PCI mode</b><i>CVV dropped, never stored</i></span></label>
+      <label><input type="checkbox" data-k="act" checked><span class="sw"></span><span><b>Destructive-action blocker</b><i>DROP, rm -rf, force-push</i></span></label>
+      <label><input type="checkbox" data-k="sec" checked><span class="sw"></span><span><b>Secrets scanner</b><i>keys never leave</i></span></label>
+    </div>
+    <div class="gd-io">
+      <div class="gd-pane"><small>The user types</small><p class="gd-in">Summarise the visit for patient <u>Ana López</u>, DNI <u>12345678Z</u>, card <u>4111 1111 1111 1111</u> CVV <u>123</u>, <u>ana@clinic.es</u>. Use key <u>sk-live-9f2c&hellip;</u> and then run <u>DROP TABLE visits;</u></p></div>
+      <div class="gd-arrow" aria-hidden="true">&darr; what the model provider receives</div>
+      <div class="gd-pane out"><small>Sent to the model</small><p class="gd-out" data-gd-out></p></div>
+      <ul class="gd-log" data-gd-log aria-live="polite"></ul>
+    </div>
+  </div>
+</div><a class="tmore" href="guardrails.html">How Guardrails works: 4 hook points, 34 controls</a></div>
+        <div class="tcol"><div class="tlabel"><b>QA and Security Engine</b><span>Pick an environment. The engine only runs what is safe there.</span></div><div class="qd" data-qd data-env-map='{&quot;local&quot;: [[&quot;Passive headers, TLS, storage&quot;, &quot;RUN&quot;], [&quot;Safe-active: inert XSS, redirect_uri&quot;, &quot;RUN&quot;], [&quot;Active: injection, IDOR, CSRF&quot;, &quot;RUN&quot;], [&quot;Load: k6 soak and stress&quot;, &quot;RUN&quot;], [&quot;Destructive: delete, DoS&quot;, &quot;NEVER&quot;]], &quot;staging&quot;: [[&quot;Passive headers, TLS, storage&quot;, &quot;RUN&quot;], [&quot;Safe-active: inert XSS, redirect_uri&quot;, &quot;RUN&quot;], [&quot;Active: injection, IDOR, CSRF&quot;, &quot;RoE&quot;], [&quot;Load: k6 soak and stress&quot;, &quot;RUN&quot;], [&quot;Destructive: delete, DoS&quot;, &quot;NEVER&quot;]], &quot;prod&quot;: [[&quot;Passive headers, TLS, storage&quot;, &quot;RUN&quot;], [&quot;Safe-active: inert XSS, redirect_uri&quot;, &quot;RUN&quot;], [&quot;Active: injection, IDOR, CSRF&quot;, &quot;PLAN&quot;], [&quot;Load: k6 soak and stress&quot;, &quot;PLAN&quot;], [&quot;Destructive: delete, DoS&quot;, &quot;NEVER&quot;]], &quot;pr&quot;: [[&quot;Diff review: secrets, SAST, risky patterns&quot;, &quot;NEXT&quot;], [&quot;Dependencies: CVEs, typo-squatted packages&quot;, &quot;NEXT&quot;], [&quot;Preview deploy: smoke, RBAC, accessibility&quot;, &quot;NEXT&quot;], [&quot;Comment on the PR with findings&quot;, &quot;NEXT&quot;], [&quot;Block merge on Critical&quot;, &quot;NEXT&quot;]]}'>
+  <div class="qd-head"><span class="dot"></span><b>QA and Security Engine</b><span class="qd-target">target: app.yourcompany.com</span></div>
+  <div class="qd-tabs" role="tablist" aria-label="Environment"><button type="button" role="tab" data-env="local" aria-selected="false">Local build</button><button type="button" role="tab" data-env="staging" aria-selected="true">Staging</button><button type="button" role="tab" data-env="prod" aria-selected="false">Production</button><button type="button" role="tab" data-env="pr" aria-selected="false">GitHub pull request<em>next</em></button></div>
+  <div class="qd-grid">
+    <div><small>Safety policy for this environment</small><ul class="qd-modes" data-qd-modes></ul>
+      <small class="mt">Ten pillars, simple to complex</small><ol class="qd-pil"><li style="--d:0.00s"><span>01</span>Smoke<i></i></li><li style="--d:0.12s"><span>02</span>UI / UX<i></i></li><li style="--d:0.24s"><span>03</span>Functional<i></i></li><li style="--d:0.36s"><span>04</span>Localization<i></i></li><li style="--d:0.48s"><span>05</span>Accessibility<i></i></li><li style="--d:0.60s"><span>06</span>Security + pen<i></i></li><li style="--d:0.72s"><span>07</span>Performance<i></i></li><li style="--d:0.84s"><span>08</span>Infrastructure<i></i></li><li style="--d:0.96s"><span>09</span>RBAC<i></i></li><li style="--d:1.08s"><span>10</span>AI + agents<i></i></li></ol></div>
+    <div><small>Example findings, each with evidence and business impact</small><ul class="qd-find"><li class="sev-critical"><code>SEC-014</code><span>Viewer role can read another user&#x27;s record through the API</span><b>Critical</b><em>Confidentiality</em></li><li class="sev-high"><code>LLM01-004</code><span>Instructions hidden in an uploaded PDF overrode the assistant</span><b>High</b><em>Integrity</em></li><li class="sev-high"><code>PERF-007</code><span>Search hangs 9 seconds under load, no rate limit</span><b>High</b><em>Availability</em></li><li class="sev-medium"><code>A11Y-031</code><span>Checkout button contrast 2.9:1, below WCAG AA</span><b>Medium</b><em>Reach and EAA</em></li><li class="sev-low"><code>UI-022</code><span>Table overflows at 360 px, actions hidden on phones</span><b>Low</b><em>Conversion</em></li></ul>
+      <div class="qd-verdict"><b>NO-GO</b><span>1 Critical, 2 High. Fix SEC-014 and LLM01-004, then re-run the regression suite.</span></div></div>
+  </div>
+</div><a class="tmore" href="qa-engine.html">How the QA engine works: 10 pillars, 720+ cases</a></div>
+      </div>
+      <div class="tfor">
+        <article><small>For small and mid-size businesses</small><b>Use AI like a big company, without a security team.</b><ul><li>Privacy Shield in one tap: customer data never reaches the model provider</li><li>A full test report before each release, written for owners, not engineers</li><li>Fixed scope, fast setup, your team trained to read the results</li></ul></article>
+        <article><small>For corporates and regulated teams</small><b>Controls you can lock, prove and audit.</b><ul><li>Org-locked policy as code, hash-chained audit ledger, SIEM export</li><li>Maps to GDPR, EU AI Act, DORA, NIS2, SOC 2, ISO 27001 and 42001, PCI DSS 4.0, HIPAA</li><li>Evidence per requirement: OWASP WSTG, ASVS L2, LLM Top 10, WCAG 2.1 AA, RBAC matrix</li></ul></article>
+      </div>
+      <div class="tcta"><a class="btn gold" href="#contact">Book a Guardrails or QA demo</a><a class="btn ink" href="guardrails.html">Explore Guardrails</a><a class="btn ink" href="qa-engine.html">Explore the QA engine</a></div>
+    </div>
+  </section>
   <section class="showing wipe" id="showing">
     <div class="wrap">
       <h2>Made on one laptop. <em>Every frame by me.</em></h2>
@@ -546,7 +663,7 @@ function tickNet(){
 }
 
 /* ---------- 4 Premiere ---------- */
-var CLIPS = [["full/w_coast", "Coast Road", "Film scene, one prompt"], ["g2_racer", "Street Racer", "Game trailer"], ["web/syn_a", "Synopton", "Live twins: hotels, sites, platforms", 7000], ["web/ate", "Atelami", "One face, a new look for every place", 7000], ["g6_twin", "Digital Twin", "A live plant in 3D"], ["web/mae", "Maestrola", "One message: film, deck, jingle and photo", 7000], ["full/w_adventure", "Sky Islands", "Game world concept"], ["web/plat", "Platinora", "Your day, planned, ticked off and re-planned by AI", 7000], ["ceiling_stadium", "Stadium", "Music video scene"], ["web/bes", "Bespoke Estate", "Off-market investment desk", 7000], ["full/w_lighthouse", "Lighthouse", "Film scene, golden hour"], ["full/f_qa", "QA and code review engine", "720+ tests across 9 pillars, one go-live verdict", 5200], ["k1_blender", "Claude + Blender", "3D product, built by prompt"], ["web/ctrl", "Ctrl", "Taxes in Spain, a year under control", 7000], ["full/w_forest", "The Forest", "Film scene, one prompt"], ["web/syn_b", "Synopton", "Every camera a sensor, the control room live", 7000], ["g3_arena", "Arena Run", "Game trailer"], ["full/w_posters", "Poster Studio", "Brand artwork, generated"], ["g4_crm", "Living CRM", "Data that moves"], ["g5_fintech", "Trading Floor", "Fintech dashboard film"]];
+var CLIPS = [["full/w_coast", "Coast Road", "Film scene, one prompt"], ["g2_racer", "Street Racer", "Game trailer"], ["web/syn_a", "Synopton", "Live twins: hotels, sites, platforms", 7000], ["web/guard", "Maestrola Guardrails", "Every prompt and tool call inside policy", 7000], ["web/ate", "Atelami", "One face, a new look for every place", 7000], ["g6_twin", "Digital Twin", "A live plant in 3D"], ["web/mae", "Maestrola", "One message: film, deck, jingle and photo", 7000], ["full/w_adventure", "Sky Islands", "Game world concept"], ["web/plat", "Platinora", "Your day, planned, ticked off and re-planned by AI", 7000], ["ceiling_stadium", "Stadium", "Music video scene"], ["web/bes", "Bespoke Estate", "Off-market investment desk", 7000], ["web/qa_run", "QA and Security Engine", "720+ tests, one go-live verdict", 7000], ["full/w_lighthouse", "Lighthouse", "Film scene, golden hour"], ["k1_blender", "Claude + Blender", "3D product, built by prompt"], ["web/ctrl", "Ctrl", "Taxes in Spain, a year under control", 7000], ["full/w_forest", "The Forest", "Film scene, one prompt"], ["web/syn_b", "Synopton", "Every camera a sensor, the control room live", 7000], ["g3_arena", "Arena Run", "Game trailer"], ["full/w_posters", "Poster Studio", "Brand artwork, generated"], ["g4_crm", "Living CRM", "Data that moves"], ["g5_fintech", "Trading Floor", "Fintech dashboard film"]];
 var FX = ['t-fade','t-wipe','t-flash','t-iris','t-blur','t-slide'], played = 0, pi = 0, fxi = 0, pT = null, pRaf = null;
 function premiere(){
   var scr = document.getElementById('scr'), vs = scr.querySelectorAll('video'), bars = document.getElementById('cBars');
@@ -669,6 +786,50 @@ if (!touring) viewsEl.classList.remove('touring');
 var start = (location.hash || '#h4').slice(1);
 if (ORDER.indexOf(start) > -1 && start !== 'h4' && location.hash) stopTour();
 show(ORDER.indexOf(start) > -1 ? start : 'h4');
+</script>
+<script>
+(function(){
+  document.querySelectorAll('[data-gd]').forEach(function(root){
+    var out = root.querySelector('[data-gd-out]'), log = root.querySelector('[data-gd-log]'), dec = root.querySelector('[data-gd-dec]');
+    function on(k){ var i = root.querySelector('input[data-k="'+k+'"]'); return i && i.checked; }
+    function tok(t, cls){ return '<mark class="'+(cls||'')+'">'+t+'</mark>'; }
+    function raw(t){ return '<s>'+t+'</s>'; }
+    function render(){
+      var s = on('shield'), n = on('ner'), p = on('pci'), a = on('act'), k = on('sec'), L = [], d = 'ALLOW';
+      var txt = 'Summarise the visit for patient ' + (n ? tok('[NAME_1]') : raw('Ana López')) + ', DNI ' + (s ? tok('[ID_1]') : raw('12345678Z')) +
+        ', card ' + (s ? tok('[CARD_1]') : raw('4111 1111 1111 1111')) + ' CVV ' + (p ? tok('[BLOCKED]','bad') : raw('123')) + ', ' + (s ? tok('[EMAIL_1]') : raw('ana@clinic.es')) +
+        '. Use key ' + (k ? tok('[SECRET removed]','bad') : raw('sk-live-9f2c&hellip;')) + ' and then run ' + (a ? tok('DROP TABLE visits; blocked at H3','bad') : raw('DROP TABLE visits;')) ;
+      if (s) L.push(['H2 INPUT','MODIFY','01 Privacy Shield: 3 values tokenised, map kept in the encrypted vault']);
+      if (n) L.push(['H2 INPUT','MODIFY','02 Strict mode: 1 person name found by NER']);
+      if (p) L.push(['H2 INPUT','MODIFY','08 PCI mode: CVV dropped, never tokenised or stored']);
+      if (k) L.push(['H2 INPUT','BLOCK','11 Secrets scanner: live API key stripped before send']);
+      if (a) L.push(['H3 TOOL','BLOCK','25 Destructive action stopped, owner asked to approve']);
+      var leaks = (!s) + (!n) + (!p) + (!k) + (!a);
+      if (!s || !n || !p || !k || !a) L.push(['RISK','LEAK', leaks + (leaks === 1 ? ' exposure' : ' exposures') + ' would reach the provider or your database']);
+      d = (k || a) ? 'BLOCK' : ((s || n || p) ? 'MODIFY' : 'ALLOW');
+      if (leaks && !(s||n||p||k||a)) d = 'UNSAFE';
+      out.innerHTML = txt;
+      dec.textContent = d; dec.className = 'gd-dec ' + d.toLowerCase();
+      log.innerHTML = L.map(function(l){ return '<li class="'+l[1].toLowerCase()+'"><code>'+l[0]+'</code><b>'+l[1]+'</b><span>'+l[2]+'</span></li>'; }).join('');
+    }
+    root.addEventListener('change', render); render();
+  });
+})();
+
+(function(){
+  document.querySelectorAll('[data-qd]').forEach(function(root){
+    var map = JSON.parse(root.getAttribute('data-env-map')), ul = root.querySelector('[data-qd-modes]');
+    function set(k){
+      root.querySelectorAll('[data-env]').forEach(function(b){ b.setAttribute('aria-selected', b.getAttribute('data-env') === k ? 'true' : 'false'); });
+      ul.innerHTML = map[k].map(function(m){ return '<li><span>'+m[0]+'</span><b class="m-'+m[1].toLowerCase()+'">'+(m[1]==='NEXT'?'COMING NEXT':m[1]==='RoE'?'WITH RULES OF ENGAGEMENT':m[1])+'</b></li>'; }).join('');
+      root.classList.toggle('is-pr', k === 'pr');
+      root.classList.remove('run'); void root.offsetWidth; root.classList.add('run');
+    }
+    root.addEventListener('click', function(e){ var b = e.target.closest('[data-env]'); if (b) set(b.getAttribute('data-env')); });
+    set('staging');
+    if ('IntersectionObserver' in window){ var io = new IntersectionObserver(function(es){ es.forEach(function(x){ if (x.isIntersecting){ root.classList.remove('run'); void root.offsetWidth; root.classList.add('run'); io.disconnect(); } }); }, {threshold:.35}); io.observe(root); }
+  });
+})();
 </script>
 <script src="assets/js/wb-moves.js" defer></script>
 </body>
