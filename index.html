@@ -242,6 +242,7 @@ img{display:block;max-width:100%}a{color:inherit}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .mark{width:30px;height:30px;flex:none;display:block}.logo{display:flex;align-items:center;gap:10px}
 .scr:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,11,18,.62) 0%,rgba(8,11,18,.38) 38%,rgba(8,11,18,0) 62%);pointer-events:none;z-index:3}.scr:after{content:"";position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(rgba(8,11,18,.72),rgba(8,11,18,0));pointer-events:none;z-index:3}.pp{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(8,11,18,.45);color:#fff;cursor:pointer;margin-left:12px;vertical-align:middle;flex:none}.pp:hover{background:rgba(255,255,255,.14)}.pp svg{width:14px;height:14px;fill:currentColor}.pp .i-play{display:none}.pp[aria-pressed="true"] .i-play{display:block}.pp[aria-pressed="true"] .i-pause{display:none}.credits .row{display:flex;align-items:center;justify-content:flex-end}
+.views.held .tp i{animation-play-state:paused}
 </style>
 <!--seo--><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="theme-color" content="#0f1d33"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta property="og:site_name" content="Pavel Pravosud"><meta property="og:image" content="https://www.pavelpravosud.com/assets/og.jpg"><meta property="og:image:alt" content="Pavel Pravosud · AI products, agents and the team to run them"><meta property="og:locale" content="en_US"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pavel Pravosud · AI products, agents and the team to run them"><meta name="twitter:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta name="twitter:image" content="https://www.pavelpravosud.com/assets/og.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://www.pavelpravosud.com/#pavel", "name": "Pavel Pravosud", "url": "https://www.pavelpravosud.com/", "image": "https://www.pavelpravosud.com/assets/og.jpg", "jobTitle": "AI product leader and founder", "description": "Designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI.", "sameAs": ["https://www.linkedin.com/in/pavel-pravosud", "https://www.youtube.com/@PavelPravosud", "https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g", "https://music.apple.com/us/artist/pavel-pravosud/6822863177", "https://github.com/pavelpravosud", "https://www.instagram.com/pavel.pravosud/"], "knowsAbout": ["AI transformation", "AI agents", "Claude plugins", "Agentic Operating System", "Product management", "Marketing automation"]}, {"@type": "WebSite", "@id": "https://www.pavelpravosud.com/#site", "url": "https://www.pavelpravosud.com/", "name": "Pavel Pravosud", "publisher": {"@id": "https://www.pavelpravosud.com/#pavel"}, "inLanguage": "en"}, {"@type": "ProfessionalService", "name": "Pavel Pravosud · AI transformation", "url": "https://www.pavelpravosud.com/#services", "provider": {"@id": "https://www.pavelpravosud.com/#pavel"}, "serviceType": ["AI transformation and adoption", "Corporate Agentic Operating System", "AI product build"], "areaServed": "Worldwide"}, {"@type": "EducationalOrganization", "name": "Stravenford Academy", "url": "https://www.skool.com/stravenford-academy-6569", "founder": {"@id": "https://www.pavelpravosud.com/#pavel"}}]}</script><!--/seo-->
 <link rel="stylesheet" href="assets/js/wb-moves.css">
@@ -546,7 +547,7 @@ function tickNet(){
 
 /* ---------- 4 Premiere ---------- */
 var CLIPS = [["full/w_coast", "Coast Road", "Film scene, one prompt"], ["g2_racer", "Street Racer", "Game trailer"], ["web/syn_a", "Synopton", "Live twins: hotels, sites, platforms", 7000], ["web/ate", "Atelami", "One face, a new look for every place", 7000], ["g6_twin", "Digital Twin", "A live plant in 3D"], ["web/mae", "Maestrola", "One message: film, deck, jingle and photo", 7000], ["full/w_adventure", "Sky Islands", "Game world concept"], ["web/plat", "Platinora", "Your day, planned, ticked off and re-planned by AI", 7000], ["ceiling_stadium", "Stadium", "Music video scene"], ["web/bes", "Bespoke Estate", "Off-market investment desk", 7000], ["full/w_lighthouse", "Lighthouse", "Film scene, golden hour"], ["full/f_qa", "QA and code review engine", "720+ tests across 9 pillars, one go-live verdict", 5200], ["k1_blender", "Claude + Blender", "3D product, built by prompt"], ["web/ctrl", "Ctrl", "Taxes in Spain, a year under control", 7000], ["full/w_forest", "The Forest", "Film scene, one prompt"], ["web/syn_b", "Synopton", "Every camera a sensor, the control room live", 7000], ["g3_arena", "Arena Run", "Game trailer"], ["full/w_posters", "Poster Studio", "Brand artwork, generated"], ["g4_crm", "Living CRM", "Data that moves"], ["g5_fintech", "Trading Floor", "Fintech dashboard film"]];
-var FX = ['t-fade','t-wipe','t-flash','t-iris','t-blur','t-slide'], pi = 0, fxi = 0, pT = null, pRaf = null;
+var FX = ['t-fade','t-wipe','t-flash','t-iris','t-blur','t-slide'], played = 0, pi = 0, fxi = 0, pT = null, pRaf = null;
 function premiere(){
   var scr = document.getElementById('scr'), vs = scr.querySelectorAll('video'), bars = document.getElementById('cBars');
   bars.innerHTML = '<span class="on"></span><em id="cN"></em>';
@@ -555,10 +556,13 @@ function premiere(){
   h.querySelectorAll('.w span').forEach(function(sp, k){ sp.style.animationDelay = (.15 + k * .07) + 's'; });
   var cur = null, start = 0, BASE = reduce ? 6000 : 3800, DUR = BASE, paused = false, left = 0;
   var pb = document.getElementById('pPause');
-  pb.onclick = function(){ paused = !paused; pb.setAttribute('aria-pressed', paused); pb.setAttribute('aria-label', paused ? 'Resume the showreel' : 'Pause the showreel');
+  pb.onclick = function(){ paused = !paused; pb.setAttribute('aria-pressed', paused); pb.setAttribute('aria-label', paused ? 'Resume the showreel' : 'Pause the showreel'); document.getElementById('views').classList.toggle('held', paused);
     if (paused){ clearTimeout(pT); left = Math.max(400, DUR - (performance.now() - start)); if (cur) cur.pause(); }
     else { start = performance.now() - (DUR - left); if (cur){ var r = cur.play(); if (r && r.catch) r.catch(function(){}); } pT = later(function(){ play(false); }, left); } };
   function play(first){
+    if (first) played = 0;
+    if (!first && played >= CLIPS.length && typeof premDone === 'function' && premDone()) return;
+    played++;
     var c = CLIPS[pi % CLIPS.length], nv = (cur === vs[0]) ? vs[1] : vs[0], fx = first ? 't-fade' : FX[fxi++ % FX.length];
     nv.className = fx === 't-flash' ? 't-fade' : fx; nv.poster = 'assets/' + c[0] + '.webp'; nv.src = 'assets/' + c[0] + '.mp4'; nv.preload = 'auto';
     var done = false;
@@ -650,9 +654,11 @@ function show(id){
   if (id === 'h2') { document.fonts.ready.then(startOrbit); document.getElementById('kin').innerHTML = kinWords[0]; ki = 1; later(kin, 2300); }
   if (id === 'h3') { buildNet(); later(tickNet, 600); }
   if (id === 'h4') premiere();
-  var dwell = id === 'h4' ? 60000 : TOUR; viewsEl.style.setProperty('--tour', (dwell / 1000) + 's');
-  if (touring) tourT = setTimeout(function(){ show(ORDER[(ORDER.indexOf(id) + 1) % ORDER.length]); }, dwell);
+  var reel = CLIPS.reduce(function(s, c){ return s + (c[3] || 3800); }, 0);
+  var dwell = id === 'h4' ? reel : TOUR; viewsEl.style.setProperty('--tour', (dwell / 1000) + 's');
+  if (touring && id !== 'h4') tourT = setTimeout(function(){ show(ORDER[(ORDER.indexOf(id) + 1) % ORDER.length]); }, dwell);
 }
+function premDone(){ if (touring && curView === 'h4'){ show(ORDER[1]); return true; } return false; }
 function stopTour(){ touring = false; clearTimeout(tourT); viewsEl.classList.remove('touring'); }
 viewsEl.querySelectorAll('button').forEach(function(b){ b.addEventListener('click', function(){ stopTour(); show(b.dataset.h); }); });
 viewsEl.addEventListener('keydown', function(e){
