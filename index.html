@@ -330,6 +330,40 @@ img{display:block;max-width:100%}a{color:inherit}
 @media(max-width:1060px){.trust-grid,.tfor{grid-template-columns:1fr}}
 @media(max-width:560px){.trust .gd-tg{grid-template-columns:1fr}}
 
+
+.tech{position:relative;min-height:min(92vh,980px);display:flex;align-items:center;overflow:hidden;background:#05070c;color:#f5f0e6}
+.tech-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tech-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,7,12,.9) 0%,rgba(5,7,12,.62) 42%,rgba(5,7,12,.12) 75%),linear-gradient(0deg,rgba(5,7,12,.6),transparent 40%)}
+.tech-copy{position:relative;z-index:2;padding-top:clamp(60px,8vw,110px);padding-bottom:clamp(60px,8vw,110px)}
+.tech-k,.syn-k{font:600 13px "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e2c27e;margin:0 0 18px}
+.tech-h{font:500 clamp(46px,7vw,112px)/.98 "Cinzel",serif;letter-spacing:.01em;margin:0 0 26px;color:#fffaf0;max-width:12ch}
+.tech-h span{display:block}.tech-w{color:#e2c27e;transition:opacity .36s,transform .36s}.tech-w.out{opacity:0;transform:translateY(14px)}
+.tech-lede{font-size:clamp(18px,1.5vw,22px);line-height:1.5;max-width:46ch;color:#e6e1d6;margin:0 0 32px}
+.tech-cases{display:grid;grid-template-columns:repeat(2,minmax(0,380px));gap:20px;margin-bottom:32px}
+.tcase{background:rgba(12,14,20,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:20px 22px}
+.tcase .tl{display:block;font:600 12.5px "Jost",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c9d0de}
+.tcase b{display:block;font:500 clamp(28px,2.6vw,42px)/1.1 "Cinzel",serif;color:#e2c27e;margin:10px 0 8px;white-space:nowrap}
+.tcase .ts{color:#e6e1d6;font-size:15.5px;line-height:1.45}
+.tech-cta,.syn-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.tech .btn.ghost{color:#fff;background:transparent;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.syn{background:#0b1322;color:#fff;padding:clamp(70px,9vw,120px) 0}
+.syn-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.sfilm{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#0e1a2e;box-shadow:0 50px 90px -50px rgba(0,0,0,.8),0 0 0 1px rgba(120,170,230,.18)}
+.sfilm video{width:100%;height:100%;object-fit:cover;display:block}
+.shud{position:absolute;left:16px;top:16px;display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(6,12,24,.7);backdrop-filter:blur(10px);font:500 13px "JetBrains Mono",monospace;color:#d6e6ff}
+.shud .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}.shud b{font-weight:600;color:#fff}.shud em{font-style:normal;color:#8ea6c8}
+.syn h2{color:#fff;font-size:clamp(26px,2.7vw,42px);line-height:1.1;margin:0 0 20px}.syn h2 em{color:#e2c27e}
+.sbeats{display:flex;gap:6px;margin-bottom:18px}.sbeats button{all:unset;cursor:pointer;padding:9px 16px;border-radius:999px;font-size:15px;color:#c9d0de;border:1px solid #2a3a58}
+.sbeats button[aria-selected="true"]{background:#c9a45c;border-color:#c9a45c;color:#121418}.sbeats button:focus-visible{outline:2px solid #e2c27e;outline-offset:2px}
+.sbeat{display:none;min-height:190px}.sbeat.on{display:block;animation:sbin .45s ease}@keyframes sbin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sbeat p{color:#c9d0de;line-height:1.6;font-size:16.5px;margin:0 0 12px}.sbeat .sbig{font:500 clamp(22px,2vw,30px)/1.25 "Cinzel",serif;color:#fff}.sbig [data-swap]{color:#9cc4ff}
+.schips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.schips li{font-size:14px;padding:7px 12px;border-radius:999px;border:1px solid #2a3a58;color:#d6dbe6}
+.sstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.sstats div{background:#101c31;border:1px solid #23304b;border-radius:14px;padding:14px}.sstats b{display:block;font:600 clamp(22px,2vw,30px) "Cinzel",serif;color:#e2c27e}.sstats span{font-size:13.5px;color:#c9d0de;line-height:1.4;display:block;margin-top:4px}
+.ssrc{font-size:13px!important;color:#8ea0c0!important;margin-top:10px!important}
+.syn .btn.ink{color:#fff;background:transparent;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.slink{color:#e2c27e;text-decoration:none;font-weight:500;padding:10px 4px}
+@media(max-width:1000px){.syn-grid{grid-template-columns:1fr}.tech-cases{grid-template-columns:1fr}.sstats{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.sbeat.on{animation:none}}
+
 </style>
 <!--seo--><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="theme-color" content="#0f1d33"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta property="og:site_name" content="Pavel Pravosud"><meta property="og:image" content="https://www.pavelpravosud.com/assets/og.jpg"><meta property="og:image:alt" content="Pavel Pravosud · AI products, agents and the team to run them"><meta property="og:locale" content="en_US"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pavel Pravosud · AI products, agents and the team to run them"><meta name="twitter:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta name="twitter:image" content="https://www.pavelpravosud.com/assets/og.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://www.pavelpravosud.com/#pavel", "name": "Pavel Pravosud", "url": "https://www.pavelpravosud.com/", "image": "https://www.pavelpravosud.com/assets/og.jpg", "jobTitle": "AI product leader and founder", "description": "Designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI.", "sameAs": ["https://www.linkedin.com/in/pavel-pravosud", "https://www.youtube.com/@PavelPravosud", "https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g", "https://music.apple.com/us/artist/pavel-pravosud/6822863177", "https://github.com/pavelpravosud", "https://www.instagram.com/pavel.pravosud/"], "knowsAbout": ["AI transformation", "AI agents", "Claude plugins", "Agentic Operating System", "Product management", "Marketing automation"]}, {"@type": "WebSite", "@id": "https://www.pavelpravosud.com/#site", "url": "https://www.pavelpravosud.com/", "name": "Pavel Pravosud", "publisher": {"@id": "https://www.pavelpravosud.com/#pavel"}, "inLanguage": "en"}, {"@type": "ProfessionalService", "name": "Pavel Pravosud · AI transformation", "url": "https://www.pavelpravosud.com/#services", "provider": {"@id": "https://www.pavelpravosud.com/#pavel"}, "serviceType": ["AI transformation and adoption", "Corporate Agentic Operating System", "AI product build"], "areaServed": "Worldwide"}, {"@type": "EducationalOrganization", "name": "Stravenford Academy", "url": "https://www.skool.com/stravenford-academy-6569", "founder": {"@id": "https://www.pavelpravosud.com/#pavel"}}]}</script><!--/seo-->
 <link rel="stylesheet" href="assets/js/wb-moves.css">
@@ -339,7 +373,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 1 LIVE BUILD -->
 <section class="hero h1" id="h1" aria-label="Hero view: Live build">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="grid">
     <div>
       <span class="tag"><b></b>Head of AI Product · building right now</span>
@@ -364,7 +398,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 2 ORBIT -->
 <section class="hero h2" id="h2" aria-label="Hero view: Orbit">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="ring" aria-hidden="true"><div class="rot" id="rot"></div></div>
   <canvas id="cv" aria-label="Pavel Pravosud, written in particles"></canvas>
   <div class="front">
@@ -378,7 +412,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 3 AGENT ROOM -->
 <section class="hero h3" id="h3" aria-label="Hero view: Agent room">
-  <nav class="nav" style="font-family:Space Grotesk"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav" style="font-family:Space Grotesk"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="grid">
     <div>
       <span class="eyebrow">LIVE · THE TEAM BEHIND EVERY LAUNCH</span>
@@ -396,7 +430,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 4 PREMIERE -->
 <section class="hero h4 on" id="h4" aria-label="Hero view: Premiere">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="scr" id="scr"><video muted playsinline preload="auto"></video><video muted playsinline preload="none"></video><div class="flashc" id="flashc"></div></div>
   <div class="scrim"></div><div class="grain"></div><div class="leak"></div>
   <div class="inner">
@@ -421,7 +455,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <div class="pg" id="pg">
   <a class="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
+  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
   <div class="strip" aria-hidden="true"><div class="track" id="strip"></div></div>
 
   <section class="wipe" id="work">
@@ -436,7 +470,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
   <section class="wipe" id="plugins">
     <div class="wrap">
-      <h2 data-wb-split>Claude plugins and skills. <em>My own toolkit. Your own corporate AOS.</em></h2>
+      <h2 data-wb-split>Claude apps, plugins and skills. <em>My own toolkit. Your own corporate AOS.</em></h2>
       <p class="sub">An Agentic Operating System: agents and skills that know your processes, tools and rules, and do the work inside them. Here are the plugins that design, build, test, film and sell everything on this page. Members of the academy get them, and new ones every week.</p>
       <div class="plugs"><a class="plug free reveal" href="https://github.com/pavelpravosud/claude-prd-plugin" rel="noopener"><span class="ptag">Free download</span><b>PRD Writer</b><p>Three agents turn a rough idea, notes or a transcript into a validated, stakeholder-ready PRD.</p><span class="pgo">Get it on GitHub</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>design-director</b><p>Decides how a site looks: 16 design schools, three directions per board, checked against every past build.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>website-builder</b><p>Plans, builds, verifies and ships scroll-driven sites with an effects menu, business blocks and SEO.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>QA &amp; security engine</b><p>720+ test cases across 9 pillars and a go-live verdict a board can read.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>match-vetting</b><p>Matches applicants to requirements with quoted proof, an API and embeddable widgets.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>job-applications</b><p>Finds roles and applies every day, with every answer taken from one checked answer bank.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>investor-outreach</b><p>Researches investors, fills pitch forms and runs email follow-ups on a schedule.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>Code video effects</b><p>23 video effects written in code: captions, clone rows, price cards, zero video credits.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>22 animation styles</b><p>One Claude skill per animation style, from velvet caricature to glass, for any story.</p><span class="pgo">Unlock in the academy</span></a><a class="plug reveal" href="https://www.skool.com/stravenford-academy-6569" rel="noopener"><span class="ptag">Members</span><b>BRD, SOW and deck builders</b><p>Agent pipelines that turn raw notes into validated requirement documents, SOWs and decks.</p><span class="pgo">Unlock in the academy</span></a></div>
       <div class="getplug reveal"><div><b>Take one home tonight.</b><p>The PRD Writer is free on GitHub: download the ZIP, upload it to Claude, type /prd-generic. The other nine, and new ones every week, come with a free Stravenford Academy registration on Skool. For your company, I set up the same toolkit as your own AOS, tuned to your processes.</p></div><div class="ctas"><a class="btn gold" href="https://github.com/pavelpravosud/claude-prd-plugin" rel="noopener">Download PRD Writer free</a><a class="btn ink" href="https://www.skool.com/stravenford-academy-6569" rel="noopener">Register to unlock all plugins</a><a class="btn ink" href="#contact">Build my company AOS</a></div></div>
@@ -501,6 +535,20 @@ img{display:block;max-width:100%}a{color:inherit}
     </div>
   </section>
 
+  <section class="tech" id="technology" aria-labelledby="tech-title">
+    <video class="tech-v" muted loop playsinline preload="none" poster="assets/tech/film.webp" data-src="assets/tech/film.mp4" data-tech-film aria-label="Frontier technology: a robot hand, an AI data hall, a quantum computer, a silicon wafer, a driverless car and an air taxi"></video>
+    <div class="tech-veil" aria-hidden="true"></div>
+    <div class="wrap tech-copy">
+      <p class="tech-k">Technology · Software engineering</p>
+      <h2 class="tech-h" id="tech-title"><span>Software for</span> <span class="tech-w" data-word>robotics.</span></h2>
+      <p class="tech-lede">I design and build the software layer around frontier hardware, and I bring AI into the systems corporations already run: from robot control rooms and digital twins to agents inside ERP, CRM and document flows.</p>
+      <div class="tech-cases">
+        <div class="tcase"><span class="tl">Robotics, autonomy and sites</span><b>3D + vision</b><span class="ts">control rooms, digital twins, fleet telemetry and computer vision on top of the hardware you already have</span></div>
+        <div class="tcase"><span class="tl">AI inside corporations</span><b>500+ models</b><span class="ts">agents and copilots wired into ERP, CRM and documents, with guardrails, audit and your team trained to run them</span></div>
+      </div>
+      <div class="tech-cta"><a class="btn gold" href="#contact">Book a technical call</a><a class="btn ghost" href="#synopton">See Synopton</a></div>
+    </div>
+  </section>
   <section class="reels wipe" id="reels">
     <div class="wrap">
       <h2 data-wb-split>Social networks on autopilot. <em>Your entire SEO and marketing team in one app.</em></h2>
@@ -510,6 +558,23 @@ img{display:block;max-width:100%}a{color:inherit}
     </div>
   </section>
 
+  <section class="syn" id="synopton" aria-labelledby="syn-title">
+    <div class="wrap">
+      <div class="syn-grid">
+        <div class="sfilm "><video muted loop playsinline preload="none" poster="assets/tech/syn-film3.webp" data-src="assets/tech/syn-film3.mp4" data-syn-film aria-label="Synopton digital twins: a data centre, a smart city, a factory, a hotel and an offshore platform"></video>
+        <div class="shud"><span class="dot"></span><b data-hud>Data centres</b><em data-hud-n>1 / 5</em></div></div>
+        <div class="syn-copy">
+          <p class="syn-k">Digital twins · computer vision · seed round open</p>
+          <h2 id="syn-title">Synopton. <em>Every building you run, live, on one screen.</em></h2>
+          <div class="sbeats" role="tablist" aria-label="Synopton pitch"><button type="button" role="tab" data-beat="0" aria-selected="true">Product</button><button type="button" role="tab" data-beat="1" aria-selected="false">Who buys</button><button type="button" role="tab" data-beat="2" aria-selected="false">Upside</button></div>
+      <div class="sbeat on" data-b="0"><p class="sbig">Live digital twins for <span data-swap>data centres.</span></p><p>Cameras, sensors, alarms and work orders, pinned to a live 3D twin of the site. The operator sees the fault, the room and the fix in one click. Working product: eight live demo twins across ten industries.</p></div>
+      <div class="sbeat" data-b="1"><p class="sbig">Governments. Hotels. Heavy industry.</p><p>Sold to owners who run many sites and pay for uptime, safety and energy.</p><ul class="schips"><li>Governments and smart cities</li><li>Hotel groups</li><li>Industrial and energy operators</li><li>Data-centre operators</li><li>Hospitals</li><li>Real-estate portfolios</li></ul></div>
+      <div class="sbeat" data-b="2"><div class="sstats"><div><b>$149.8B</b><span>digital twin market by 2030, up from $21.1B in 2025</span></div><div><b>47.9%</b><span>expected market growth a year</span></div><div><b>1 &rarr; 100s</b><span>of sites: a 90-day pilot on one asset, then priced per site</span></div></div><p class="ssrc">Market: MarketsandMarkets, Digital Twin Market, 2025 to 2030.</p></div>
+          <div class="syn-cta"><a class="btn gold" href="synopton.html">Explore Synopton</a><a class="btn ink" href="#contact">Request the deck</a><a class="slink" href="https://www.synopton.com" rel="noopener">synopton.com &#8599;</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="gband wipe" id="games">
     <div class="wrap">
       <h2>Games engine. <em>Play from a link or download as an app.</em></h2>
@@ -860,6 +925,37 @@ show(ORDER.indexOf(start) > -1 ? start : 'h4');
     set('staging');
     if ('IntersectionObserver' in window){ var io = new IntersectionObserver(function(es){ es.forEach(function(x){ if (x.isIntersecting){ root.classList.remove('run'); void root.offsetWidth; root.classList.add('run'); io.disconnect(); } }); }, {threshold:.35}); io.observe(root); }
   });
+})();
+</script>
+<script>
+(function(){
+  var red = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function lazy(v, cb){ if (!v) return; var on=false;
+    function chk(){ var r=v.getBoundingClientRect(), vis=r.top<innerHeight*1.2&&r.bottom>0;
+      if (vis && !v.getAttribute('src')){ v.src=v.getAttribute('data-src'); v.load(); }
+      if (vis && !on && !red){ on=true; var p=v.play(); if(p&&p.catch)p.catch(function(){}); } else if (!vis && on){ on=false; v.pause(); } }
+    addEventListener('scroll', chk, {passive:true}); chk(); if (cb) v.addEventListener('timeupdate', cb); }
+  // Technology film: the word changes on every 4 s cut
+  var tf=document.querySelector('[data-tech-film]'), we=document.querySelector('[data-word]');
+  if (tf && we){ var W=['robotics.','AI data centres.','quantum labs.','chip fabs.','autonomy.','air mobility.'], wi=0;
+    lazy(tf, function(){ var i=Math.floor((tf.currentTime+0.25)/4)%W.length; if(i===wi) return; wi=i; we.classList.add('out'); setTimeout(function(){ we.textContent=W[i]; we.classList.remove('out'); },360); });
+    if (red){ setInterval(function(){ wi=(wi+1)%W.length; we.textContent=W[wi]; },3000); } }
+  // Synopton film: industry caption follows the film
+  var AT=[0, 6.9, 13.8, 20.7, 27.6], WRAP=33.9, HUD=["Data centres", "Smart cities", "Factories", "Hotels", "Offshore energy"], SW=["data centres.", "smart cities.", "factories.", "hotels.", "offshore fields."];
+  document.querySelectorAll('[data-syn-film]').forEach(function(v){
+    var box=v.closest('section,header')||document, hud=box.querySelector('[data-hud]'), hn=box.querySelector('[data-hud-n]'), sw=box.querySelectorAll('[data-swap]'), ch=-1;
+    lazy(v, function(){ var t=v.currentTime, i=0; AT.forEach(function(a,k){ if(t>=a-0.05) i=k; }); if (t>=WRAP) i=0; if(i===ch) return; ch=i;
+      if(hud) hud.textContent=HUD[i]; if(hn) hn.textContent=(i+1)+' / '+HUD.length; sw.forEach(function(s){ s.textContent=SW[i]; }); });
+  });
+  // Pitch beats
+  document.querySelectorAll('.sbeats').forEach(function(tabs){ var root=tabs.parentNode;
+    tabs.addEventListener('click', function(e){ var b=e.target.closest('[data-beat]'); if(!b) return; var k=b.getAttribute('data-beat');
+      tabs.querySelectorAll('[data-beat]').forEach(function(x){ x.setAttribute('aria-selected', x===b?'true':'false'); });
+      root.querySelectorAll('.sbeat').forEach(function(p){ p.classList.toggle('on', p.getAttribute('data-b')===k); }); }); });
+  // Revenue model
+  var rm=document.querySelector('[data-rev]'); if (rm){ var s=rm.querySelector('[name=sites]'), f=rm.querySelector('[name=fee]'), o=rm.querySelector('[data-arr]'), so=rm.querySelector('[data-sites]'), fo=rm.querySelector('[data-fee]');
+    function upd(){ var a=s.value*f.value*1000; so.textContent=s.value; fo.textContent='€'+f.value+'k'; o.textContent='€'+(a>=1e6?(a/1e6).toFixed(1)+'M':Math.round(a/1e3)+'k'); }
+    s.addEventListener('input',upd); f.addEventListener('input',upd); upd(); }
 })();
 </script>
 <script src="assets/js/wb-moves.js" defer></script>
