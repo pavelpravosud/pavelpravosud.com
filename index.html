@@ -33,7 +33,7 @@ img{display:block;max-width:100%}a{color:inherit}
 .stage[data-view="h4"] .views{background:rgba(12,14,20,.82);box-shadow:0 0 0 1px rgba(255,255,255,.14)}
 .stage[data-view="h4"] .views .lbl{color:#c9cdd8}.stage[data-view="h4"] .views button{color:#e9e6dd}.stage[data-view="h4"] .views button[aria-selected="true"]{background:#e2c27e;color:#121418}
 .foot{position:absolute;left:clamp(18px,4vw,56px);bottom:22px;font-size:12px;color:#55545c;z-index:5}
-@media(max-width:820px){.nav .links{display:none}.views{top:76px;left:12px;right:12px;transform:none;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}.views .lbl{display:none}.views button{padding:9px 12px;font-size:13px}.hero .grid{padding-top:140px!important}.h2 .front{bottom:40px}}
+@media(max-width:820px){.nav .links{display:none}.views{top:auto;bottom:max(14px,env(safe-area-inset-bottom));left:12px;right:12px;transform:none;overflow-x:auto;scrollbar-width:none;justify-content:space-between;gap:2px}.views::-webkit-scrollbar{display:none}.views .lbl{display:none}.views button{flex:none;padding:10px 11px;font-size:13px}.views button .x{display:none}.hero .grid{padding-top:84px!important}.h2 .front{bottom:90px}.snd{margin-left:2px;padding-left:6px}.snd .snd-t,.snd .snd-sw{display:none!important}.snd-b{padding:3px}.snd-b img{width:34px;height:34px}}
 
 /* ============ 1 LIVE BUILD ============ */
 .h1{background:#fafaf7}
@@ -148,7 +148,7 @@ img{display:block;max-width:100%}a{color:inherit}
 .credits b{display:block;font:600 24px/1.2 "Cinzel",serif;letter-spacing:.05em;color:#fff;margin:6px 0 4px}
 .credits .bars{display:flex;gap:5px;justify-content:flex-start;margin-top:12px}.credits .bars{align-items:center}.credits .bars em{font:500 11px 'JetBrains Mono',monospace;font-style:normal;color:#cfd5e2;margin-left:10px}.credits .bars span{width:120px;height:3px;border-radius:2px;background:rgba(255,255,255,.28);overflow:hidden}
 .credits .bars span.on{background:linear-gradient(90deg,#e2c27e var(--p,0%),rgba(255,255,255,.28) var(--p,0%))}
-@media(max-width:820px){.credits{display:none}.h4 .inner{padding-bottom:72px}.scrim{background:linear-gradient(0deg,rgba(9,11,17,.88) 0%,rgba(9,11,17,.55) 50%,rgba(9,11,17,.1) 100%)}}
+@media(max-width:820px){.credits{display:none}.h4 .inner{padding-bottom:84px}.stage .foot{display:none}.scrim{background:linear-gradient(0deg,rgba(9,11,17,.88) 0%,rgba(9,11,17,.55) 50%,rgba(9,11,17,.1) 100%)}}
 
 /* ============ BELOW THE HERO (start-page style previews) ============ */
 .pg{--paper:#f6f3ec;--paper2:#ece5d6;--navy:#0f1d33;--gold:#a8823a;--gold-hi:#e2c27e;--gold-deep:#7a5c22;--ink-soft:#4b5670;font-family:"Jost","Inter Tight",sans-serif;color:#0f1d33;background:var(--paper)}
@@ -254,6 +254,8 @@ img{display:block;max-width:100%}a{color:inherit}
 .snd-l{display:flex;gap:10px;padding-right:10px;font-size:12.5px;white-space:nowrap}.snd-l a{color:inherit;text-decoration:none;opacity:.75}.snd-l a:hover{opacity:1;text-decoration:underline}
 @media(max-width:820px){.snd-l{display:none}}@media(min-width:821px) and (max-width:1600px){.views{left:auto;right:clamp(16px,2.4vw,40px);transform:none}}
 @media(prefers-reduced-motion:reduce){.eq i{animation:none;height:9px}}
+
+@media(max-width:820px) and (max-height:760px){.h4 .now{display:none}.h4 h1{font-size:clamp(26px,8vw,34px)}.h4 .inner p{font-size:15px;line-height:1.45;margin-top:10px}.h4 .inner .btn{padding:12px 18px;font-size:15px}}
 
 .gd,.qd{background:#0b1222;color:#e6e9f0;border:1px solid #23304b;border-radius:20px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.55);font-size:15px}
 .gd-head,.qd-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #1d2943;background:#0e172b}
@@ -388,8 +390,117 @@ img{display:block;max-width:100%}a{color:inherit}
 @media(max-width:1000px){.syn-grid{grid-template-columns:1fr}.tech-cases{grid-template-columns:1fr}.sstats{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.sbeat.on{animation:none}}
 
+
+/* ===== Maestrola ===== */
+.mae{position:relative;background:#f6f1e7;color:#0e0e0f;padding:clamp(70px,9vw,130px) 0;overflow:hidden}
+.mae:before{content:"";position:absolute;right:-10%;top:-20%;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(circle,rgba(200,169,106,.22),transparent 65%);pointer-events:none}
+.mae .wrap{position:relative}
+.maehead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(30px,4vw,54px)}
+.maek{display:flex;align-items:center;gap:12px;font:600 13px "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8f6f33;margin:0 0 16px}
+.seal{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid #c8a96a;box-shadow:inset 0 0 0 3px #f6f1e7,inset 0 0 0 4.5px #c8a96a;font:600 18px "Cinzel",serif;color:#8f6f33;flex:none}
+.seal.sm{width:34px;height:34px;font-size:15px}
+.maeh{font:500 clamp(36px,6.6vw,112px)/.95 "Cinzel",serif!important;letter-spacing:.05em!important;text-transform:uppercase;color:#0e0e0f!important;margin:0!important}
+.maesub{font:500 clamp(22px,2.4vw,36px)/1.2 "Cinzel",serif;color:#8f6f33;margin:10px 0 0}
+.maelead{font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:#3b3a36;margin:0 0 8px;max-width:620px;justify-self:end}
+.maegrid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr);gap:clamp(18px,2.6vw,40px);align-items:stretch}
+.cond{background:#fffdf8;border:1px solid #e4d9c2;border-radius:24px;padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;gap:14px;box-shadow:0 40px 80px -50px rgba(14,14,15,.35)}
+.orch{position:relative;height:clamp(190px,17vw,250px)}
+.orch svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orch path{fill:none;stroke:#e4d9c2;stroke-width:.6;vector-effect:non-scaling-stroke;stroke-dasharray:3 3}
+.orch path.on{stroke:#c8a96a;stroke-width:2.2;stroke-dasharray:none}
+.mnode{position:absolute;transform:translate(-50%,0);min-width:86px;text-align:center;padding:8px 10px;border-radius:14px;background:#f6f1e7;border:1px solid #e4d9c2;transition:background .3s,border-color .3s,transform .3s}
+.mnode b{display:block;font:600 15px "Jost",sans-serif}.mnode span{display:block;font:500 12px "JetBrains Mono",monospace;color:#6f6a5f}
+.mnode em{display:block;font-style:normal;font:600 13px "Jost",sans-serif;color:#fff;max-height:0;overflow:hidden;transition:max-height .3s}
+.mnode.on{background:#0e0e0f;border-color:#0e0e0f;color:#fff;transform:translate(-50%,-4px)}.mnode.on span{color:#c8a96a}.mnode.on em{max-height:20px;margin-top:2px}
+.baton{position:absolute;width:12px;height:12px;border-radius:50%;background:#c8a96a;box-shadow:0 0 0 6px rgba(200,169,106,.25);left:50%;top:100%;transform:translate(-50%,-50%);opacity:0}
+.comp{display:flex;align-items:center;gap:12px;border:1px solid #e4d9c2;border-radius:16px;padding:12px 12px 12px 12px;background:#fff}
+.comp p{flex:1;margin:0;font-size:16.5px;line-height:1.4;min-height:2.8em;color:#0e0e0f}
+.comp p:after{content:"";display:inline-block;width:2px;height:1.05em;background:#8f6f33;margin-left:2px;vertical-align:-2px;animation:mblink 1s steps(1) infinite}
+@keyframes mblink{50%{opacity:0}}
+.send{flex:none;width:36px;height:36px;border-radius:10px;background:#8a6a2e;color:#fff;display:grid;place-items:center;font-weight:700}
+.mres{display:flex;flex-direction:column;gap:3px;border-left:3px solid #c8a96a;background:#f6f1e7;border-radius:12px;padding:12px 14px;transition:opacity .3s,transform .3s}
+.mres b{font:600 16px "Jost",sans-serif}.mres span{font-size:14px;color:#6f6a5f}
+.mres.wait{opacity:.25;transform:translateY(6px)}
+.qchips{display:flex;flex-wrap:wrap;gap:8px}
+.qchips button{all:unset;cursor:pointer;padding:10px 14px;border-radius:999px;border:1px solid #e4d9c2;font:500 14.5px "Jost",sans-serif;color:#3b3a36;background:#fff;-webkit-tap-highlight-color:transparent}
+.qchips button[aria-pressed="true"]{background:#0e0e0f;color:#fff;border-color:#0e0e0f}
+.qchips button:focus-visible{outline:2px solid #8f6f33;outline-offset:2px}
+.maewin{margin:0;border-radius:22px;overflow:hidden;background:#fff;border:1px solid #e4d9c2;box-shadow:0 50px 90px -50px rgba(14,14,15,.45);display:flex;flex-direction:column}
+.maewin .bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#efe7d6;border-bottom:1px solid #e4d9c2}
+.maewin .bar i{width:10px;height:10px;border-radius:50%;background:#d6c9ad}.maewin .bar span{margin-left:10px;font:500 13px "JetBrains Mono",monospace;color:#6f6a5f;background:#fffdf8;border-radius:999px;padding:4px 14px}
+.maewin video{display:block;width:100%;flex:1;min-height:0;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#f6f1e7}
+.maestats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:clamp(22px,3vw,36px)}
+.maestats div{border-top:2px solid #c8a96a;padding-top:12px}.maestats b{display:block;font:500 clamp(24px,2.4vw,34px) "Cinzel",serif;color:#0e0e0f}.maestats span{font-size:15px;color:#5b574e;line-height:1.45}
+.maecta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:clamp(22px,3vw,34px)}
+.mae .slink{color:#8f6f33;font-weight:600;text-decoration:none;padding:10px 0}
+@media(max-width:980px){.maehead,.maegrid{grid-template-columns:minmax(0,1fr)}.maestats{grid-template-columns:1fr 1fr}.maewin{order:-1}}
+@media(max-width:520px){.mnode{min-width:0;padding:6px 7px}.mnode b{font-size:13px}.mnode span{font-size:12px}.mnode em{font-size:11.5px}.orch{height:200px}.qchips button{padding:9px 12px;font-size:14px}.maestats span{font-size:14px}}
+
+/* ===== Career ===== */
+.car{background:#fffdf8;color:#121418;padding:clamp(70px,9vw,130px) 0;border-top:1px solid #e9e1d0}
+.carhead{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,4vw,64px);align-items:end}
+.car h2{margin:0}.car h2 em{font-style:normal;color:#9a7a3e}
+.carlead{font-size:clamp(17px,1.35vw,19.5px);line-height:1.6;color:#3d4456;margin:0}
+.carstats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:clamp(30px,4vw,50px) 0}
+.carstats div{background:#0f1d33;color:#fff;border-radius:16px;padding:16px 16px 18px}
+.carstats b{display:block;font:600 clamp(26px,2.6vw,38px) "Cinzel",serif;color:#e2c27e}.carstats span{font-size:14.5px;line-height:1.4;color:#c9d0de}
+.ctrack{list-style:none;margin:0;padding:34px 0 0;display:grid;grid-template-columns:repeat(7,1fr);gap:12px;position:relative}
+.crole:before{content:"";position:absolute;left:0;right:-12px;top:-25px;height:2px;background:#e4dccb;transition:background .5s}.crole:last-child:before{right:0}.crole.in:before{background:#c9a45c}
+.crole{position:relative;display:flex;flex-direction:column;gap:4px;padding:16px 14px 18px;border-radius:16px;background:#f6f3ec;border:1px solid #e9e1d0;opacity:.35;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.crole.in{opacity:1;transform:none}
+.cdot{position:absolute;left:16px;top:-31px;width:14px;height:14px;border-radius:50%;background:#fffdf8;border:2px solid #c9a45c}
+.crole.in .cdot{background:#c9a45c}
+.crole time{font:500 12.5px "JetBrains Mono",monospace;color:#9a7a3e;letter-spacing:.04em}
+.crole b{font:600 16px/1.25 "Jost",sans-serif}.crole em{font-style:normal;font-size:14px;color:#5b6375}.crole p{margin:6px 0 0;font-size:14.5px;line-height:1.45;color:#2a3348}
+.crole.now{background:#0f1d33;border-color:#0f1d33;color:#fff}.crole.now b{color:#fff}.crole.now em{color:#e2c27e}.crole.now p{color:#d6dbe6}.crole.now time{color:#e2c27e}
+.crole.now .cdot{background:#e2c27e;border-color:#e2c27e;box-shadow:0 0 0 6px rgba(226,194,126,.3)}
+.carfoot{display:grid;grid-template-columns:1.3fr 1.2fr auto;gap:18px;align-items:center;margin-top:clamp(24px,3vw,38px)}
+.cside{display:flex;flex-direction:column;gap:4px;border-left:3px solid #c9a45c;padding-left:14px}.cside b{font-size:16px}.cside span{font-size:15px;color:#3d4456;line-height:1.5}
+.cedu{display:flex;flex-wrap:wrap;gap:8px}.cedu span{padding:8px 12px;border-radius:999px;border:1px solid #ddd4c2;font-size:14px;background:#f6f3ec}
+.ccta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.car .slink{color:#7a5c22;font-weight:600;text-decoration:none;padding:10px 0}
+@media(max-width:1180px){.carstats{grid-template-columns:repeat(3,1fr)}.carfoot{grid-template-columns:1fr}}
+@media(min-width:981px) and (max-width:1320px){.ctrack{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:250px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:12px}.crole{scroll-snap-align:start}}
+@media(max-width:980px){.carhead{grid-template-columns:1fr}
+.ctrack{grid-template-columns:1fr;padding:0 0 0 30px;gap:12px}
+.crole:before{left:-22px;right:auto;top:0;bottom:-12px;width:2px;height:auto}.crole:last-child:before{bottom:50%}
+.cdot{left:-28px;top:20px}}
+@media(max-width:520px){.carstats{grid-template-columns:1fr 1fr}.carstats div{padding:14px}}
+@media(prefers-reduced-motion:reduce){.crole{opacity:1;transform:none}}
+
 </style>
 <!--seo--><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="theme-color" content="#0f1d33"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta property="og:site_name" content="Pavel Pravosud"><meta property="og:image" content="https://www.pavelpravosud.com/assets/og.jpg"><meta property="og:image:alt" content="Pavel Pravosud · AI products, agents and the team to run them"><meta property="og:locale" content="en_US"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pavel Pravosud · AI products, agents and the team to run them"><meta name="twitter:description" content="Pavel Pravosud designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI. 17 products, AI transformation, Stravenford Academy."><meta name="twitter:image" content="https://www.pavelpravosud.com/assets/og.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://www.pavelpravosud.com/#pavel", "name": "Pavel Pravosud", "url": "https://www.pavelpravosud.com/", "image": "https://www.pavelpravosud.com/assets/og.jpg", "jobTitle": "AI product leader and founder", "description": "Designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI.", "sameAs": ["https://www.linkedin.com/in/pavel-pravosud", "https://www.youtube.com/@PavelPravosud", "https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g", "https://music.apple.com/us/artist/pavel-pravosud/6822863177", "https://github.com/pavelpravosud", "https://www.instagram.com/pavel.pravosud/"], "knowsAbout": ["AI transformation", "AI agents", "Claude plugins", "Agentic Operating System", "Product management", "Marketing automation"]}, {"@type": "WebSite", "@id": "https://www.pavelpravosud.com/#site", "url": "https://www.pavelpravosud.com/", "name": "Pavel Pravosud", "publisher": {"@id": "https://www.pavelpravosud.com/#pavel"}, "inLanguage": "en"}, {"@type": "ProfessionalService", "name": "Pavel Pravosud · AI transformation", "url": "https://www.pavelpravosud.com/#services", "provider": {"@id": "https://www.pavelpravosud.com/#pavel"}, "serviceType": ["AI transformation and adoption", "Corporate Agentic Operating System", "AI product build"], "areaServed": "Worldwide"}, {"@type": "EducationalOrganization", "name": "Stravenford Academy", "url": "https://www.skool.com/stravenford-academy-6569", "founder": {"@id": "https://www.pavelpravosud.com/#pavel"}}]}</script><!--/seo-->
+<style id="mnav-css">
+.mbtn{display:none}
+@media(max-width:1180px){
+.mbtn{all:unset;box-sizing:border-box;position:fixed;top:max(10px,env(safe-area-inset-top));right:14px;z-index:95;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;cursor:pointer;background:rgba(15,29,51,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 24px -10px rgba(0,0,0,.5),0 0 0 1px rgba(226,194,126,.45);-webkit-tap-highlight-color:transparent}
+.mbtn:focus-visible{outline:2px solid #e2c27e;outline-offset:3px}
+.mbtn i{position:absolute;left:14px;right:14px;height:2px;border-radius:2px;background:#f6f3ec;transition:transform .3s,opacity .2s}
+.mbtn i:nth-child(1){top:16px}.mbtn i:nth-child(2){top:22px}.mbtn i:nth-child(3){top:28px}
+.mopen .mbtn i:nth-child(1){transform:translateY(6px) rotate(45deg)}.mopen .mbtn i:nth-child(2){opacity:0}.mopen .mbtn i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.pnav .links,.snav .links,.stage .nav .links{display:none!important}
+.pnav,.snav{padding-right:74px!important}
+.pnav .logo span,.snav .logo span{white-space:nowrap}
+.pnav .btn,.snav .btn{white-space:nowrap;padding:9px 16px!important;font-size:14px!important}
+.stage .nav .btn{display:none!important}
+}
+@media(max-width:420px){.pnav .btn,.snav .btn{display:none!important}}
+.msheet{position:fixed;inset:0;z-index:94;background:#0b1322;color:#f6f3ec;display:flex;flex-direction:column;padding:calc(max(10px,env(safe-area-inset-top)) + 64px) 22px calc(24px + env(safe-area-inset-bottom));overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .28s,transform .28s,visibility 0s .28s}
+.mopen .msheet{opacity:1;visibility:visible;transform:none;transition:opacity .28s,transform .28s}
+.mopen{overflow:hidden}
+.msheet .mk{font:500 12px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#e2c27e;margin:0 0 10px}
+.msheet nav{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.msheet nav a{display:flex;flex-direction:column;gap:3px;padding:14px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:#fff;text-decoration:none;font:600 17px "Jost",sans-serif;min-height:48px}
+.msheet nav a small{font:400 13px/1.3 "Jost",sans-serif;color:#9aa6bd}
+.msheet nav a:active{background:rgba(226,194,126,.16)}
+.msheet .mp{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.msheet .mp a{padding:11px 15px;border-radius:999px;border:1px solid rgba(226,194,126,.45);color:#e2c27e;text-decoration:none;font:500 15px "Jost",sans-serif}
+.msheet .mc{margin-top:auto;padding-top:22px;display:flex;flex-direction:column;gap:10px}
+.msheet .mc a{display:flex;justify-content:center;align-items:center;min-height:52px;border-radius:999px;text-decoration:none;font:600 16px "Jost",sans-serif}
+.msheet .mc .g{background:linear-gradient(135deg,#e2c27e,#c9a45c);color:#121418}.msheet .mc .o{border:1px solid rgba(255,255,255,.35);color:#fff}
+.msheet .cp{margin:16px 0 0;font-size:13px;color:#7f8aa3;text-align:center}
+@media(max-width:340px){.msheet nav{grid-template-columns:1fr}}
+@media(min-width:1181px){.msheet{display:none}}
+</style>
 <link rel="stylesheet" href="assets/js/wb-moves.css">
 </head>
 <body>
@@ -470,16 +581,16 @@ img{display:block;max-width:100%}a{color:inherit}
 <div class="views touring" id="views" role="tablist" aria-label="Choose a hero view">
   <span class="lbl">View</span>
   <button role="tab" aria-selected="true" data-h="h4">Premiere<span class="tp"><i></i></span></button>
-  <button role="tab" aria-selected="false" data-h="h1">Live build<span class="tp"><i></i></span></button>
+  <button role="tab" aria-selected="false" data-h="h1">Live<span class="x"> build</span><span class="tp"><i></i></span></button>
   <button role="tab" aria-selected="false" data-h="h2">Orbit<span class="tp"><i></i></span></button>
-  <button role="tab" aria-selected="false" data-h="h3">Agent room<span class="tp"><i></i></span></button>
+  <button role="tab" aria-selected="false" data-h="h3">Agent<span class="x"> room</span><span class="tp"><i></i></span></button>
 <span class="snd" id="snd"><span role="button" tabindex="0" class="snd-b" id="sndB" aria-pressed="false" aria-label="Play Keep the Blame by Pavel Pravosud"><img loading="lazy" decoding="async" src="assets/audio/keep-the-blame.webp" alt="" width="34" height="34"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="snd-t"><small>Sound off</small><b>Keep the Blame</b></span><span class="snd-sw" aria-hidden="true"></span></span><span class="snd-l"><a href="https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g" rel="noopener" target="_blank">Spotify</a><a href="https://music.apple.com/us/artist/pavel-pravosud/6822863177" rel="noopener" target="_blank">Apple Music</a></span><audio id="sndA" src="assets/audio/keep-the-blame.m4a" preload="none" loop></audio></span></div>
 </main>
 
 
 <div class="pg" id="pg">
   <a class="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#games">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="#academy">Academy</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
+  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#maestrola">Maestrola</a><a href="#trust">AI Trust</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#games">Games</a><a href="#music">Music</a><a href="#career">Career</a><a href="#services">Services</a><a href="#academy">Academy</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
   <div class="strip" aria-hidden="true"><div class="track" id="strip"></div></div>
 
   <section class="wipe" id="work">
@@ -501,6 +612,35 @@ img{display:block;max-width:100%}a{color:inherit}
     </div>
   </section>
 
+  <section class="mae" id="maestrola" aria-labelledby="mae-title">
+    <div class="wrap">
+      <div class="maehead">
+        <div>
+          <p class="maek"><span class="seal sm" aria-hidden="true">M</span>Multimodal AI orchestrator · live at maestrola.com</p>
+          <h2 id="mae-title" class="maeh">Maestrola</h2>
+          <p class="maesub">Every AI, one chat.</p>
+        </div>
+        <p class="maelead">Your team asks in plain words. Maestrola picks the right model out of 500+ for each job, keeps private data out of the prompt, and hands back the finished file: a report, a deck, a video, a song.</p>
+      </div>
+      <div class="maegrid">
+        <div class="cond" data-cond>
+          <div class="orch" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 100 Q 36.0 70 10 67" data-p="0"/><path d="M50 100 Q 41.95 70 27 31" data-p="1"/><path d="M50 100 Q 50.0 70 50 17" data-p="2"/><path d="M50 100 Q 58.05 70 73 31" data-p="3"/><path d="M50 100 Q 64.0 70 90 67" data-p="4"/></svg><div class="mnode" data-s="0" style="left:10%;top:58%"><b>Text</b><span>369 models</span><em data-m></em></div><div class="mnode" data-s="1" style="left:27%;top:22%"><b>Image</b><span>80 models</span><em data-m></em></div><div class="mnode" data-s="2" style="left:50%;top:8%"><b>Video</b><span>86 models</span><em data-m></em></div><div class="mnode" data-s="3" style="left:73%;top:22%"><b>Voice</b><span>9 models</span><em data-m></em></div><div class="mnode" data-s="4" style="left:90%;top:58%"><b>Music</b><span>9 models</span><em data-m></em></div><span class="baton"></span></div>
+          <div class="comp"><span class="seal" aria-hidden="true">M</span><p data-typed aria-live="polite">Make a 10-second launch video of our new product.</p><span class="send" aria-hidden="true">&#8593;</span></div>
+          <div class="mres" data-res><b data-r1>Video ready · 10 s · 1080p</b><span data-r2>Answered by Kling · Policy check passed</span></div>
+          <div class="qchips" role="group" aria-label="Try a request"><button type="button" data-q="0" aria-pressed="true">Make a video</button><button type="button" data-q="1" aria-pressed="false">Check a contract</button><button type="button" data-q="2" aria-pressed="false">Board deck</button><button type="button" data-q="3" aria-pressed="false">Hero image</button><button type="button" data-q="4" aria-pressed="false">Voice-over</button><button type="button" data-q="5" aria-pressed="false">Jingle</button></div>
+        </div>
+        <figure class="maewin"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>maestrola.com</span></div>
+          <video muted loop playsinline preload="none" poster="assets/web/mae.webp" data-src="assets/web/mae.mp4" data-mae-film aria-label="Maestrola app: chat, image, video, voice, slides and music apps in one workspace"></video></figure>
+      </div>
+      <div class="maestats">
+        <div><b>500+</b><span>AI models behind one chat window</span></div>
+        <div><b>6 apps</b><span>Chat, image, video, voice, slides, music</span></div>
+        <div><b>Built in</b><span>Guardrails, Privacy Shield, audit trail</span></div>
+        <div><b>Your brand</b><span>White-label for companies, your logo and address</span></div>
+      </div>
+      <div class="maecta"><a class="btn gold" href="https://www.maestrola.com" rel="noopener">Try Maestrola free &#8599;</a><a class="btn ink" href="#contact">Book a team demo</a><a class="slink" href="guardrails.html">How Guardrails keeps it safe &#8594;</a></div>
+    </div>
+  </section>
   <section class="trust" id="trust" data-wb-nav-dark>
     <div class="wrap">
       <h2 data-wb-split>The trust layer for AI. <em>Guardrails on every call, QA before every release.</em></h2>
@@ -624,6 +764,28 @@ img{display:block;max-width:100%}a{color:inherit}
     </div>
   </section>
 
+  <section class="car" id="career" aria-labelledby="car-title">
+    <div class="wrap">
+      <div class="carhead">
+        <div><p class="eyebrow">Career</p><h2 id="car-title">24 years of shipping products. <em>Now I build them myself.</em></h2></div>
+        <p class="carlead">From card payments and banking to healthcare AI and government platforms. I have run product teams of up to 140 people, owned budgets up to €70M and reported to the board. Today I lead AI product at Presight AI and build my own products with AI on the side.</p>
+      </div>
+      <div class="carstats">
+        <div><b>24</b><span>years in product leadership</span></div>
+        <div><b>140</b><span>people in the largest organisation I led</span></div>
+        <div><b>€70M</b><span>largest budget owned</span></div>
+        <div><b>€342M</b><span>annual revenue grown at IPBS</span></div>
+        <div><b>26+</b><span>public hospitals running my clinical AI</span></div>
+        <div><b>8</b><span>countries delivered in, from the UAE to Argentina</span></div>
+      </div>
+      <ol class="ctrack" data-ctrack><li class="crole"><span class="cdot" aria-hidden="true"></span><time>2002-2006</time><b>Technical Product Manager</b><em>Epay Processing · USA</em><p>SMS payments for emerging markets, time to market 23% faster</p></li><li class="crole"><span class="cdot" aria-hidden="true"></span><time>2006-2011</time><b>Group Product Manager</b><em>Deutsche Finanz · Geneva</em><p>Online banking to 320,000+ users in year one, fraud detection up 38%</p></li><li class="crole"><span class="cdot" aria-hidden="true"></span><time>2011-2016</time><b>Head of Product</b><em>IPBS · Basel</em><p>Revenue to €342M and 1.21M mobile users, a 68-person product organisation</p></li><li class="crole"><span class="cdot" aria-hidden="true"></span><time>2016-2019</time><b>Chief Product Owner</b><em>EUIPO · Alicante</em><p>Digital transformation of an EU agency, release cycle from 12 to 8 months</p></li><li class="crole"><span class="cdot" aria-hidden="true"></span><time>2019-2021</time><b>Principal Product Manager, Payments</b><em>MultiSafepay · Amsterdam</em><p>Fraud prevention to 89% on instant payments, POS certified with Visa and Mastercard</p></li><li class="crole"><span class="cdot" aria-hidden="true"></span><time>2021-2025</time><b>Chief Product Officer, Healthcare AI</b><em>Osimis · Liège</em><p>Clinical AI in 26+ public hospitals across the EU and LATAM, churn down 21%</p></li><li class="crole now"><span class="cdot" aria-hidden="true"></span><time>2025-now</time><b>Head of Product, AI</b><em>Presight AI, a G42 company · Abu Dhabi</em><p>Government and enterprise AI platforms, a 26-person team, AI agents that cut SOW and PRD time by 84%</p></li></ol>
+      <div class="carfoot">
+        <div class="cside"><b>Alongside, 2024 to now</b><span>17 products designed and built end to end with AI: orchestration, digital twins, games, plugins. Everything on this page.</span></div>
+        <div class="cedu"><span>DBA in Governmental AI, in progress</span><span>MSc Big Data and Analytics</span><span>Executive MBA</span><span>PMP</span></div>
+        <div class="ccta"><a class="btn ink" href="mailto:pavel.pravosud.cpo@gmail.com?subject=Product%20leadership%20role">Talk about a leadership role</a><a class="slink" href="https://www.linkedin.com/in/pavel-pravosud" rel="noopener">LinkedIn &#8599;</a></div>
+      </div>
+    </div>
+  </section>
   <section class="svc wipe" id="services">
     <div class="wrap">
       <h2 data-wb-split>Work with me. <em>Three ways in.</em></h2>
@@ -998,6 +1160,45 @@ show(ORDER.indexOf(start) > -1 ? start : 'h4');
     s.addEventListener('input',upd); f.addEventListener('input',upd); upd(); }
 })();
 </script>
+<script>
+(function(){
+  var red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Maestrola film
+  document.querySelectorAll('[data-mae-film]').forEach(function(v){var on=false;function c(){var r=v.getBoundingClientRect(),vis=r.height>0&&r.top<innerHeight*1.2&&r.bottom>0;if(vis&&!v.getAttribute('src')){v.src=v.getAttribute('data-src');v.load()}if(red)return;if(vis&&!on){on=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}else if(!vis&&on){on=false;v.pause()}}addEventListener('scroll',c,{passive:true});c()});
+  // Conductor
+  var C=document.querySelector('[data-cond]');
+  if(C){var R=[["Make a video", "Make a 10-second launch video of our new product.", 2, "Kling", "Video ready \u00b7 10 s \u00b7 1080p", "Policy check passed"], ["Check a contract", "Check this supplier contract PDF for risky clauses.", 0, "Claude", "3 risky clauses flagged, summary ready", "Privacy Shield: 4 names masked before sending"], ["Board deck", "Turn these Q3 numbers into a 10-slide board deck.", 0, "GPT", "Deck ready \u00b7 10 slides \u00b7 PPTX", "Policy check passed"], ["Hero image", "Create a hero image for our landing page, warm light.", 1, "Seedream", "4 images ready to pick", "Brand colours applied"], ["Voice-over", "Read the launch script in Spanish, calm male voice.", 3, "ElevenLabs", "Voice-over ready \u00b7 0:42 \u00b7 ES", "Policy check passed"], ["Jingle", "Make a 30-second jingle for the launch video.", 4, "Suno", "Song ready \u00b7 0:30 \u00b7 WAV", "Policy check passed"]],S=[["Text", "369"], ["Image", "80"], ["Video", "86"], ["Voice", "9"], ["Music", "9"]],typed=C.querySelector('[data-typed]'),res=C.querySelector('[data-res]'),r1=C.querySelector('[data-r1]'),r2=C.querySelector('[data-r2]'),
+    btns=[].slice.call(C.querySelectorAll('.qchips button')),nodes=[].slice.call(C.querySelectorAll('.mnode')),paths=[].slice.call(C.querySelectorAll('.orch path')),baton=C.querySelector('.baton'),
+    cur=0,tt=null,auto=null,user=false,seen=false;
+    function light(k,m){nodes.forEach(function(n,i){n.classList.toggle('on',i===k);n.querySelector('[data-m]').textContent=i===k?m:''});paths.forEach(function(p,i){p.classList.toggle('on',i===k)})}
+    function fly(k){if(red||!baton.animate)return;var n=nodes[k],o=C.querySelector('.orch').getBoundingClientRect(),r=n.getBoundingClientRect();
+      var x=(r.left+r.width/2-o.left)/o.width*100,y=(r.top+r.height-o.top)/o.height*100;
+      baton.animate([{left:'50%',top:'100%',opacity:1},{left:x+'%',top:y+'%',opacity:1},{left:x+'%',top:y+'%',opacity:0}],{duration:900,easing:'cubic-bezier(.3,.7,.2,1)'})}
+    function go(i){cur=i;clearInterval(tt);var q=R[i];btns.forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false')});
+      light(-1,'');res.classList.add('wait');r1.textContent='Choosing the right model\u2026';r2.textContent='';var t=q[1],n=0;if(red){typed.textContent=t;done();return}typed.textContent='';
+      tt=setInterval(function(){n+=2;typed.textContent=t.slice(0,n);if(n>=t.length){clearInterval(tt);setTimeout(done,250)}},28);
+      function done(){light(q[2],q[3]);fly(q[2]);setTimeout(function(){r1.textContent=q[4];r2.textContent='Answered by '+q[3]+' · '+q[5];res.classList.remove('wait')},650)}}
+    btns.forEach(function(b,i){b.addEventListener('click',function(){user=true;clearInterval(auto);auto=null;go(i)})});
+    light(R[0][2],R[0][3]);
+    function tick(){var r=C.getBoundingClientRect(),vis=r.top<innerHeight*.8&&r.bottom>innerHeight*.2;
+      if(vis&&!seen){seen=true;go(0)}
+      if(vis&&!auto&&!user&&!red){auto=setInterval(function(){go((cur+1)%R.length)},4600)}else if(!vis&&auto){clearInterval(auto);auto=null}}
+    addEventListener('scroll',tick,{passive:true});tick();}
+  // Career track
+  var T=document.querySelector('[data-ctrack]');
+  if(T){var items=[].slice.call(T.children),fired=false;
+    function run(){if(fired)return;var r=T.getBoundingClientRect();if(r.top<innerHeight*.8&&r.bottom>0){fired=true;T.style.setProperty('--cp','1');
+      items.forEach(function(li,i){setTimeout(function(){li.classList.add('in')},red?0:180*i)})}}
+    addEventListener('scroll',run,{passive:true});run();}
+})();
+</script>
+<button class="mbtn" id="mbtn" type="button" aria-controls="msheet" aria-expanded="false" aria-label="Open menu"><i></i><i></i><i></i></button><div class="msheet" id="msheet" aria-hidden="true" role="dialog" aria-label="Site menu"><p class="mk">Pavel Pravosud · menu</p><nav><a href="#work">Work<small>Products and platforms</small></a><a href="#plugins">AI OS<small>Claude apps, plugins and skills</small></a><a href="#maestrola">Maestrola<small>Every AI, one chat</small></a><a href="#trust">AI Trust<small>Guardrails and QA engine</small></a><a href="#technology">Technology<small>Robotics, AI and Synopton</small></a><a href="#reels">Marketing<small>Reels on autopilot</small></a><a href="#showing">Films<small>Shorts, trailers, music videos</small></a><a href="#games">Games<small>Play from a link</small></a><a href="#music">Music<small>Original songs</small></a><a href="#career">Career<small>24 years of product leadership</small></a><a href="#services">Services<small>Work with me</small></a><a href="#academy">Academy<small>Stravenford Academy</small></a></nav><div class="mp"><a href="guardrails.html">Guardrails</a><a href="qa-engine.html">QA engine</a><a href="synopton.html">Synopton</a><a href="work.html">All 17 products</a></div><div class="mc"><a class="g" href="#contact">Book a call</a><a class="o" href="https://www.linkedin.com/in/pavel-pravosud" rel="noopener">LinkedIn</a></div><p class="cp">© 2026 Pavel Pravosud. All rights reserved.</p></div><script>(function(){var b=document.getElementById('mbtn'),s=document.getElementById('msheet');if(!b||!s)return;var d=document.documentElement;
+function set(o){d.classList.toggle('mopen',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');s.setAttribute('aria-hidden',o?'false':'true');if(o){var f=s.querySelector('a');f&&f.focus({preventScroll:true})}}
+b.addEventListener('click',function(){set(!d.classList.contains('mopen'))});
+s.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&d.classList.contains('mopen')){set(false);b.focus()}});
+addEventListener('resize',function(){if(innerWidth>1180)set(false)});
+var v=document.getElementById('views');if(v)v.addEventListener('click',function(e){if(e.target.closest('button')&&innerWidth<=820&&scrollY>0&&scrollY<innerHeight*2)setTimeout(function(){scrollTo({top:0,behavior:'smooth'})},60)})})();</script>
 <script src="assets/js/wb-moves.js" defer></script>
 </body>
 </html>
