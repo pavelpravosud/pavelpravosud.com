@@ -35,17 +35,41 @@ h1{font-size:clamp(34px,5vw,68px);line-height:1.05}h1 em,h2 em{font-style:normal
 .tcase .ts{color:#e6e1d6;font-size:15.5px;line-height:1.45}
 .tech-cta,.syn-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .tech .btn.ghost{color:#fff;background:transparent;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
-.syn{background:#0b1322;color:#fff;padding:clamp(70px,9vw,120px) 0}
+.syn{background:#06101d;color:#fff;padding:0 0 clamp(50px,6vw,90px)}
+.synhero{position:relative;min-height:max(100svh,720px);display:flex;align-items:center;overflow:hidden}
+.synbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.synveil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,16,29,.92) 0%,rgba(6,16,29,.72) 38%,rgba(6,16,29,.15) 70%),linear-gradient(0deg,#06101d 0%,rgba(6,16,29,0) 22%)}
+.syncopy{position:relative;z-index:2;padding-top:clamp(70px,8vw,110px);padding-bottom:clamp(70px,8vw,110px);max-width:1560px}
+.syncopy>*{max-width:760px}
+.synk{display:flex;align-items:center;gap:14px;font:600 13.5px "Jost",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#c9d6ea;margin:0 0 18px}
+.synk .pill{display:inline-grid;place-items:center;min-width:44px;height:32px;border-radius:999px;border:1px solid #4f8fd6;color:#9cc4ff;font:600 14px "JetBrains Mono",monospace;letter-spacing:.04em}
+.synh{font:500 clamp(46px,9vw,150px)/.95 "Cinzel",serif!important;text-transform:none!important;letter-spacing:.005em!important;color:#fff!important;margin:0 0 10px!important}
+.synsub{font:500 clamp(24px,2.6vw,40px)/1.2 "Cinzel",serif;color:#8fc8ff;margin:0 0 34px;text-transform:none}
+.syn .shud{position:absolute;left:auto;right:clamp(16px,3vw,40px);top:auto;bottom:clamp(20px,4vh,40px);z-index:3}
+.synmore{margin-top:30px;border:1px solid #c4512f;border-radius:18px;background:#0a1626;overflow:hidden}
+.synmore summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:20px 26px}.synmore summary::-webkit-details-marker{display:none}
+.synmore summary b{font-size:clamp(17px,1.4vw,21px);font-weight:500}.synmore summary em{margin-left:auto;font-style:normal;color:#93a0b8;font-size:15px}
+.pm{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid #c9d0de;position:relative}.pm:before,.pm:after{content:"";position:absolute;left:50%;top:50%;width:16px;height:2px;background:#fff;transform:translate(-50%,-50%)}.pm:after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .25s}.synmore[open] .pm:after{transform:translate(-50%,-50%) rotate(0)}
+.synmore[open]>*:not(summary){animation:sbin .45s ease}.synmore>.camgrid,.synmore>.cams,.synmore>.syn-cta{margin-left:26px;margin-right:26px}
+.camgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(20px,3vw,48px);align-items:end;padding:18px 0 26px}
+.camh{font:500 clamp(30px,3.6vw,56px)/1.05 "Cinzel",serif;color:#fff;margin:0 0 14px}.camp{color:#9cc4ff;font-size:clamp(17px,1.4vw,21px);line-height:1.5;margin:0}
+.feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.feed li{display:grid;grid-template-columns:86px 1fr;gap:12px;background:#0f1d33;border-radius:12px;padding:12px 16px;border-left:3px solid var(--tone,#7fd8ff);font-size:15px;color:#d6dbe6;animation:sbin .4s ease}
+.feed time{font:500 13px "JetBrains Mono",monospace;color:#8ea0c0}.feed b{color:#fff}
+.syn .cams{border-radius:16px;overflow:hidden;background:#000;aspect-ratio:1440/540;margin-bottom:26px}.syn .cams video{width:100%;height:100%;object-fit:cover;display:block}
+.sbeats{display:flex;gap:0;margin-bottom:22px;max-width:720px}.sbeats button{all:unset;cursor:pointer;flex:1;padding:14px 0 0;border-top:2px solid rgba(255,255,255,.22);font:600 14px "Jost",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#93a0b8;margin-right:14px}
+.sbeats button[aria-selected="true"]{border-top-color:#8fc8ff;color:#fff;background:none}
+.sdots{margin:0;padding:0 0 0 22px;color:#e1e7f0;font-size:clamp(16px,1.3vw,19px);line-height:1.6}.sdots li{margin-bottom:8px}.sdots li::marker{color:#8fc8ff}
+@media(max-width:820px){.camgrid{grid-template-columns:1fr}.synmore summary em{display:none}.synveil{background:linear-gradient(0deg,rgba(6,16,29,.95) 30%,rgba(6,16,29,.55))}}
 .syn-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
 .sfilm{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#0e1a2e;box-shadow:0 50px 90px -50px rgba(0,0,0,.8),0 0 0 1px rgba(120,170,230,.18)}
 .sfilm video{width:100%;height:100%;object-fit:cover;display:block}
 .shud{position:absolute;left:16px;top:16px;display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(6,12,24,.7);backdrop-filter:blur(10px);font:500 13px "JetBrains Mono",monospace;color:#d6e6ff}
 .shud .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}.shud b{font-weight:600;color:#fff}.shud em{font-style:normal;color:#8ea6c8}
 .syn h2{color:#fff;font-size:clamp(26px,2.7vw,42px);line-height:1.1;margin:0 0 20px}.syn h2 em{color:#e2c27e}
-.sbeats{display:flex;gap:6px;margin-bottom:18px}.sbeats button{all:unset;cursor:pointer;padding:9px 16px;border-radius:999px;font-size:15px;color:#c9d0de;border:1px solid #2a3a58}
-.sbeats button[aria-selected="true"]{background:#c9a45c;border-color:#c9a45c;color:#121418}.sbeats button:focus-visible{outline:2px solid #e2c27e;outline-offset:2px}
+.sbeats button:focus-visible{outline:2px solid #e2c27e;outline-offset:2px}
 .sbeat{display:none;min-height:190px}.sbeat.on{display:block;animation:sbin .45s ease}@keyframes sbin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.sbeat p{color:#c9d0de;line-height:1.6;font-size:16.5px;margin:0 0 12px}.sbeat .sbig{font:500 clamp(22px,2vw,30px)/1.25 "Cinzel",serif;color:#fff}.sbig [data-swap]{color:#9cc4ff}
+.sbeat p{color:#d6dde8;line-height:1.6;font-size:17px;margin:0 0 12px}.sbeat .sbig{font:500 clamp(24px,2.3vw,36px)/1.25 "Jost",sans-serif;color:#fff;text-transform:none}.sbig [data-swap]{color:#8fc8ff}
 .schips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}.schips li{font-size:14px;padding:7px 12px;border-radius:999px;border:1px solid #2a3a58;color:#d6dbe6}
 .sstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.sstats div{background:#101c31;border:1px solid #23304b;border-radius:14px;padding:14px}.sstats b{display:block;font:600 clamp(22px,2vw,30px) "Cinzel",serif;color:#e2c27e}.sstats span{font-size:13.5px;color:#c9d0de;line-height:1.4;display:block;margin-top:4px}
 .ssrc{font-size:13px!important;color:#8ea0c0!important;margin-top:10px!important}
@@ -54,7 +78,7 @@ h1{font-size:clamp(34px,5vw,68px);line-height:1.05}h1 em,h2 em{font-style:normal
 @media(prefers-reduced-motion:reduce){.sbeat.on{animation:none}}
 
 .sp-top{background:#0b1322;color:#fff;padding:clamp(40px,6vw,80px) 0 clamp(50px,6vw,90px)}
-.sp-top .crumb{font-size:14px;color:#8ea0c0;margin:0 0 18px}.sp-top .crumb a{color:#c9d0de;display:inline-block;padding:8px 0}
+.sp-top .crumb{font-size:14px;color:#8ea0c0;margin:0 0 18px}.synpage .crumb{font-size:14px;color:#8ea0c0;margin:0 0 16px}.synpage .crumb a{color:#c9d0de;display:inline-block;padding:8px 0}.synpage{padding-bottom:0}
 .sp-top h1{color:#fff;font-size:clamp(40px,5.4vw,82px);line-height:1.02;margin:0 0 10px}.sp-top h1 em{color:#e2c27e}
 .sp-top .sub{color:#c9d0de;font-size:18px;margin:0 0 28px}.sp-top .sfilm{margin-bottom:28px}
 .sp{padding:clamp(60px,8vw,110px) 0}.sp h2{font-size:clamp(28px,3.4vw,48px);line-height:1.1;margin:0 0 14px}.sp .lead{max-width:70ch;margin-bottom:26px}
@@ -78,22 +102,26 @@ h1{font-size:clamp(34px,5vw,68px);line-height:1.05}h1 em,h2 em{font-style:normal
 </style><!--seo--><link rel="canonical" href="https://www.pavelpravosud.com/synopton.html"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%279%27 fill=%27%23C9A45C%27/%3E%3Cpath d=%27M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11%27 fill=%27none%27 stroke=%27%23121418%27 stroke-width=%272.7%27 stroke-linecap=%27round%27/%3E%3Ccircle cx=%2722.6%27 cy=%2723.2%27 r=%272.5%27 fill=%27%23121418%27/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="theme-color" content="#0f1d33"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:title" content="Synopton · Digital twins and computer vision · Pavel Pravosud"><meta property="og:description" content="Synopton: live digital twins and computer vision for data centres, smart cities, factories, hotels and offshore energy. Seed round open."><meta property="og:url" content="https://www.pavelpravosud.com/synopton.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Pavel Pravosud"><meta property="og:image" content="https://www.pavelpravosud.com/assets/og.jpg"><meta property="og:image:alt" content="Synopton · Digital twins and computer vision · Pavel Pravosud"><meta property="og:locale" content="en_US"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Synopton · Digital twins and computer vision · Pavel Pravosud"><meta name="twitter:description" content="Synopton: live digital twins and computer vision for data centres, smart cities, factories, hotels and offshore energy. Seed round open."><meta name="twitter:image" content="https://www.pavelpravosud.com/assets/og.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Synopton · Digital twins and computer vision · Pavel Pravosud", "description": "Synopton: live digital twins and computer vision for data centres, smart cities, factories, hotels and offshore energy. Seed round open.", "url": "https://www.pavelpravosud.com/synopton.html", "author": {"@type": "Person", "@id": "https://www.pavelpravosud.com/#pavel", "name": "Pavel Pravosud", "url": "https://www.pavelpravosud.com/", "image": "https://www.pavelpravosud.com/assets/og.jpg", "jobTitle": "AI product leader and founder", "description": "Designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI.", "sameAs": ["https://www.linkedin.com/in/pavel-pravosud", "https://www.youtube.com/@PavelPravosud", "https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g", "https://music.apple.com/us/artist/pavel-pravosud/6822863177", "https://github.com/pavelpravosud", "https://www.instagram.com/pavel.pravosud/"], "knowsAbout": ["AI transformation", "AI agents", "Claude plugins", "Agentic Operating System", "Product management", "Marketing automation"]}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pavelpravosud.com/"}, {"@type": "ListItem", "position": 2, "name": "Synopton", "item": "https://www.pavelpravosud.com/synopton.html"}]}</script><!--/seo-->
 </head><body>
 <nav class="snav"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="index.html#work">Work</a><a href="index.html#plugins">AI OS</a><a href="guardrails.html">Guardrails</a><a href="qa-engine.html">QA engine</a><a href="synopton.html">Synopton</a><a href="index.html#reels">Marketing</a><a href="index.html#games">Games</a><a href="index.html#music">Music</a><a href="index.html#services">Services</a><a href="index.html#academy">Academy</a></span><a class="btn gold sm" href="index.html#contact">Book a call</a></nav>
-<header class="sp-top"><div class="wrap">
-  <p class="crumb"><a href="index.html">Pavel Pravosud</a> / <a href="index.html#technology">Technology</a> / Synopton</p>
-  <h1>Synopton. <em>Every building you run, live, on one screen.</em></h1>
-  <p class="sub">Digital twins and computer vision · seed round open · <a class="slink" href="https://www.synopton.com" rel="noopener">synopton.com &#8599;</a></p>
-  <div class="sfilm big"><video muted loop playsinline preload="none" poster="assets/tech/syn-film3.webp" data-src="assets/tech/syn-film3.mp4" data-syn-film aria-label="Synopton digital twins: a data centre, a smart city, a factory, a hotel and an offshore platform"></video>
-        <div class="shud"><span class="dot"></span><b data-hud>Data centres</b><em data-hud-n>1 / 5</em></div></div>
-  <div class="syn-copy" style="max-width:980px"><div class="sbeats" role="tablist" aria-label="Synopton pitch"><button type="button" role="tab" data-beat="0" aria-selected="true">Product</button><button type="button" role="tab" data-beat="1" aria-selected="false">Who buys</button><button type="button" role="tab" data-beat="2" aria-selected="false">Upside</button></div>
-      <div class="sbeat on" data-b="0"><p class="sbig">Live digital twins for <span data-swap>data centres.</span></p><p>Cameras, sensors, alarms and work orders, pinned to a live 3D twin of the site. The operator sees the fault, the room and the fix in one click. Working product: eight live demo twins across ten industries.</p></div>
+<header class="syn synpage"><div class="synhero">
+  <video class="synbg" muted loop playsinline preload="none" poster="assets/tech/syn-film3.webp" data-src="assets/tech/syn-film3.mp4" data-syn-film aria-label="Synopton digital twins: a data centre, a smart city, a factory, a hotel and an offshore platform"></video>
+  <div class="synveil" aria-hidden="true"></div>
+  <div class="wrap syncopy">
+    <p class="crumb"><a href="index.html">Pavel Pravosud</a> / <a href="index.html#technology">Technology</a> / Synopton</p>
+    <p class="synk"><span class="pill">01</span>Digital twins · computer vision · seed round open</p>
+    <h1 class="synh">Synopton</h1>
+    <p class="synsub">Every building you run, live, on one screen.</p>
+    <div class="sbeats" role="tablist" aria-label="Synopton pitch"><button type="button" role="tab" data-beat="0" aria-selected="true">Product</button><button type="button" role="tab" data-beat="1" aria-selected="false">Who buys</button><button type="button" role="tab" data-beat="2" aria-selected="false">Upside</button></div>
+      <div class="sbeat on" data-b="0"><p class="sbig">Live digital twins for <span data-swap>data centres.</span></p><ul class="sdots"><li>Cameras, sensors, alarms and work orders, pinned to a live 3D twin of the site.</li><li>The operator sees the fault, the room and the fix in one click.</li><li>Working product: eight live demo twins across ten industries.</li></ul></div>
       <div class="sbeat" data-b="1"><p class="sbig">Governments. Hotels. Heavy industry.</p><p>Sold to owners who run many sites and pay for uptime, safety and energy.</p><ul class="schips"><li>Governments and smart cities</li><li>Hotel groups</li><li>Industrial and energy operators</li><li>Data-centre operators</li><li>Hospitals</li><li>Real-estate portfolios</li></ul></div>
       <div class="sbeat" data-b="2"><div class="sstats"><div><b>$149.8B</b><span>digital twin market by 2030, up from $21.1B in 2025</span></div><div><b>47.9%</b><span>expected market growth a year</span></div><div><b>1 &rarr; 100s</b><span>of sites: a 90-day pilot on one asset, then priced per site</span></div></div><p class="ssrc">Market: MarketsandMarkets, Digital Twin Market, 2025 to 2030.</p></div>
-  <div class="syn-cta"><a class="btn gold" href="#access">Request the deck</a><a class="btn ink" href="index.html#contact">Book a 20-minute call</a></div></div>
+    <div class="syn-cta"><a class="btn gold" href="#access">Request the deck</a><a class="btn ink" href="index.html#contact">Book a 20-minute call</a><a class="slink" href="https://www.synopton.com" rel="noopener">synopton.com &#8599;</a></div>
+  </div>
+  <div class="shud"><span class="dot"></span><b data-hud>Data centres</b><em data-hud-n>1 / 5</em></div>
 </div></header>
 <section class="sp dk"><div class="wrap"><p class="syn-k">Computer vision · live on the twin</p><h2>Every camera <em>becomes a sensor.</em></h2>
 <p class="lead">Synopton needs no new hardware. It reads the cameras a site already has, flags missing PPE, queues, lift faults and plant overload, pins each event to the twin and opens the work order.</p>
-<div class="cams"><video muted loop playsinline preload="none" poster="assets/tech/syn-cams.webp" data-src="assets/tech/syn-cams.mp4" data-syn-cams aria-label="Synopton camera wall with live detections across six cameras and three sites"></video></div></div></section>
-<section class="sp cr"><div class="wrap"><p class="syn-k" style="color:#7a5c22">Synopton · the investment case</p><h2>A $150B market by 2030. <em style="color:#7a5c22">Sold one site at a time.</em></h2>
+<ul class="feed" data-feed aria-live="off" style="margin-bottom:22px"></ul><div class="cams"><video muted loop playsinline preload="none" poster="assets/tech/syn-cams.webp" data-src="assets/tech/syn-cams.mp4" data-syn-cams aria-label="Synopton camera wall with live detections across six cameras and three sites"></video></div></div></section>
+<section class="sp cr" id="case"><div class="wrap"><p class="syn-k" style="color:#7a5c22">Synopton · the investment case</p><h2>A $150B market by 2030. <em style="color:#7a5c22">Sold one site at a time.</em></h2>
 <div class="mkt">
  <div class="card"><small>Digital twin market</small><div class="bars"><div style="height:14%">$21.1B</div><div style="height:100%">$149.8B</div></div><div class="bars-l"><span>2025</span><span>2030</span></div><b class="n">47.9%</b><span>a year, expected growth</span><p class="note">MarketsandMarkets, 2025 to 2030.</p></div>
  <div><small style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#7a5c22">Why buyers pay</small><div class="why" style="margin-top:10px">
@@ -143,13 +171,19 @@ h1{font-size:clamp(34px,5vw,68px);line-height:1.05}h1 em,h2 em{font-style:normal
     tabs.addEventListener('click', function(e){ var b=e.target.closest('[data-beat]'); if(!b) return; var k=b.getAttribute('data-beat');
       tabs.querySelectorAll('[data-beat]').forEach(function(x){ x.setAttribute('aria-selected', x===b?'true':'false'); });
       root.querySelectorAll('.sbeat').forEach(function(p){ p.classList.toggle('on', p.getAttribute('data-b')===k); }); }); });
+  // Camera feed
+  var feed=document.querySelector('[data-feed]');
+  if (feed){ var EV=[['#E5484D','CAM-04 · Offshore','No hard hat on the process deck. Supervisor paged.'],['#F5A524','CAM-02 · Data centre','Chiller CH-3-2 at 98% load. Clean booked before the heat peak.'],['#F5A524','CAM-12 · Hotel','Lift 3 certificate expires tonight. Work order opened.'],['#2FBF71','CAM-01 · Hotel','Arrival court clear. Queue 0.'],['#2FBF71','CAM-04 · Hotel','Kitchen hygiene PPE confirmed.'],['#7FD8FF','Twin · Hotel','5 guests waiting at L22. Second car called.']], ei=0, ft=null;
+    function push(){ var e=EV[ei%EV.length]; ei++; var li=document.createElement('li'); li.style.setProperty('--tone',e[0]); li.innerHTML='<time>'+new Date().toLocaleTimeString('en-GB')+'</time><span><b>'+e[1]+'</b> · '+e[2]+'</span>'; feed.insertBefore(li,feed.firstChild); while(feed.children.length>4) feed.removeChild(feed.lastChild); }
+    for (var k=0;k<4;k++) push();
+    function ftick(){ var r=feed.getBoundingClientRect(), vis=r.height>0&&r.top<innerHeight&&r.bottom>0; if(vis&&!ft&&!red) ft=setInterval(push,2600); else if(!vis&&ft){clearInterval(ft);ft=null;} }
+    addEventListener('scroll',ftick,{passive:true}); document.addEventListener('toggle',ftick,true); }
+  document.querySelectorAll('[data-syn-cams]').forEach(function(v){ var on=false; function c(){ var r=v.getBoundingClientRect(), vis=r.height>0&&r.top<innerHeight*1.2&&r.bottom>0; if(vis&&!v.getAttribute('src')){v.src=v.getAttribute('data-src');v.load();} if(vis&&!on){on=true;var p=v.play();if(p&&p.catch)p.catch(function(){});} else if(!vis&&on){on=false;v.pause();} } addEventListener('scroll',c,{passive:true}); document.addEventListener('toggle',c,true); c(); });
   // Revenue model
   var rm=document.querySelector('[data-rev]'); if (rm){ var s=rm.querySelector('[name=sites]'), f=rm.querySelector('[name=fee]'), o=rm.querySelector('[data-arr]'), so=rm.querySelector('[data-sites]'), fo=rm.querySelector('[data-fee]');
     function upd(){ var a=s.value*f.value*1000; so.textContent=s.value; fo.textContent='€'+f.value+'k'; o.textContent='€'+(a>=1e6?(a/1e6).toFixed(1)+'M':Math.round(a/1e3)+'k'); }
     s.addEventListener('input',upd); f.addEventListener('input',upd); upd(); }
 })();
-(function(){ var v=document.querySelector('[data-syn-cams]'); if(!v) return; var on=false;
- function c(){ var r=v.getBoundingClientRect(), vis=r.top<innerHeight*1.2&&r.bottom>0; if(vis&&!v.getAttribute('src')){v.src=v.getAttribute('data-src');v.load();} if(vis&&!on){on=true;var p=v.play();if(p&&p.catch)p.catch(function(){});} else if(!vis&&on){on=false;v.pause();} }
- addEventListener('scroll',c,{passive:true}); c(); })();</script>
+</script>
 <p class="pfoot">© 2026 Pavel Pravosud. All rights reserved.</p>
 </body></html>
