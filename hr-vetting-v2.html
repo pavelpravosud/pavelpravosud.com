@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<!-- website-builder · © 2026 Pavel Pravosud. All rights reserved. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match Vetting for HR · Pavel Pravosud</title><meta name="description" content="AI screening for HR and staffing: every applicant checked in seconds against rules HR owns, quoted proof on every pass, four lanes and no auto-rejection, plus sourcing of jobs and candidates.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Jost:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0}body{font-family:"Jost","Inter Tight",system-ui,sans-serif;color:#0f1d33;background:#f6f3ec;-webkit-font-smoothing:antialiased}
+a{color:inherit}img,video{display:block;max-width:100%}
+.snav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px clamp(18px,4vw,48px);background:rgba(246,243,236,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #ddd4c2}
+.snav .logo{display:flex;gap:10px;align-items:center;font-weight:600;text-decoration:none}.snav .logo .mark{width:28px;height:28px}.snav .logo i{width:28px;height:28px;border-radius:8px;background:#0f1d33;color:#e2c27e;display:grid;place-items:center;font-style:normal;font-size:12px}
+.snav .links{display:flex;gap:22px}.snav .links a{text-decoration:none;opacity:.8}.snav .links a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .25s}.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(120deg,#e2c27e,#a8823a);color:#121418}.btn.sm{padding:10px 16px;font-size:14px}.btn.ink{color:#0f1d33;box-shadow:inset 0 0 0 1.5px #0f1d33}
+.wrap{max-width:1500px;margin:0 auto;padding:0 clamp(20px,3.6vw,56px)}
+h1,h2,h3{font-family:"Cinzel",Georgia,serif;font-weight:500;text-transform:uppercase;letter-spacing:.02em;margin:0}
+h1{font-size:clamp(34px,5vw,68px);line-height:1.05}h1 em,h2 em{font-style:normal;color:#7a5c22}
+.lead{font-size:clamp(17px,1.4vw,20px);line-height:1.55;color:#4b5670;max-width:60ch;margin:18px 0 0}
+.top{padding:clamp(48px,7vw,90px) 0 clamp(28px,4vw,48px)}
+.pfoot{background:#0b0f18;color:#b9c0cf;font-size:13px;padding:22px;text-align:center;margin:0}
+@media(max-width:820px){.snav .links{display:none}}
+
+.gd,.qd{background:#0b1222;color:#e6e9f0;border:1px solid #23304b;border-radius:20px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.55);font-size:15px}
+.gd-head,.qd-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid #1d2943;background:#0e172b}
+.gd-head .dot,.qd-head .dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.15)}
+.gd-head b,.qd-head b{font-weight:600;letter-spacing:.02em}
+.gd-dec{margin-left:auto;font:600 12px "JetBrains Mono",monospace;letter-spacing:.1em;padding:6px 10px;border-radius:6px;background:#1f2a44;color:#c9d0de}
+.gd-dec.modify{background:#3b2f12;color:#f3d27a}.gd-dec.block{background:#3a1820;color:#ff9aa8}.gd-dec.unsafe{background:#5b1121;color:#fff}
+.gd-body{display:grid;grid-template-columns:minmax(220px,.8fr) 1.4fr;gap:0}
+.gd-tg{display:flex;flex-direction:column;gap:4px;padding:16px;border-right:1px solid #1d2943}
+.gd-tg label{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;padding:10px;border-radius:12px;cursor:pointer}
+.gd-tg label:hover{background:#121d35}
+.gd-tg input{position:absolute;opacity:0;pointer-events:none}
+.gd-tg .sw{grid-row:span 1;width:42px;height:24px;border-radius:999px;background:#2a3550;position:relative;transition:background .25s}
+.gd-tg .sw:after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .25s}
+.gd-tg input:checked+.sw{background:#c9a45c}.gd-tg input:checked+.sw:after{transform:translateX(18px)}
+.gd-tg input:focus-visible+.sw{outline:2px solid #e2c27e;outline-offset:3px}
+.gd-tg b{display:block;font-weight:600;font-size:15px}.gd-tg i{display:block;font-style:normal;color:#93a0b8;font-size:13px;margin-top:2px}
+.gd-io{padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.gd-pane{background:#0f1a31;border:1px solid #1f2b47;border-radius:12px;padding:12px 14px}
+.gd-pane small,.qd small{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#8ea0c0;margin-bottom:6px}
+.gd-pane p{margin:0;line-height:1.6;font:400 14.5px/1.65 "JetBrains Mono",monospace;color:#d6dbe6;word-break:break-word}
+.gd-in u{text-decoration:none;background:rgba(255,120,140,.16);color:#ffb3bf;border-radius:4px;padding:0 3px}
+.gd-out mark{background:rgba(201,164,92,.2);color:#f3d27a;border-radius:4px;padding:0 3px;transition:all .3s}.gd-out mark.bad{background:rgba(255,120,140,.2);color:#ff9aa8}
+.gd-out s{text-decoration:none;background:#5b1121;color:#fff;border-radius:4px;padding:0 3px}
+.gd-arrow{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0;letter-spacing:.06em}
+.gd-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;min-height:290px}
+.gd-log li{display:grid;grid-template-columns:86px 70px 1fr;gap:10px;align-items:baseline;font-size:13.5px;color:#c9d0de}
+.gd-log code{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}.gd-log b{font:600 12px "JetBrains Mono",monospace}
+.gd-log .modify b{color:#f3d27a}.gd-log .ask b{color:#9cc4ff}.gd-log .allow b{color:#7ee2a0}.gd-dec.ask{background:#1b2c4d;color:#9cc4ff}.gd-out .route{display:block;margin-top:8px;color:#8ea0c0}.gd-log .block b{color:#ff9aa8}.gd-log .leak b{color:#fff;background:#8a1a2e;border-radius:4px;padding:1px 5px}
+.qd-target{margin-left:auto;font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}
+.qd-tabs{display:flex;gap:6px;padding:12px 14px 0;flex-wrap:wrap}
+.qd-tabs button{all:unset;cursor:pointer;padding:9px 14px;border-radius:999px;font-size:14px;color:#c9d0de;border:1px solid #23304b}
+.qd-tabs button[aria-selected="true"]{background:#c9a45c;color:#121418;border-color:#c9a45c}.qd-tabs button:focus-visible{outline:2px solid #e2c27e;outline-offset:2px}
+.qd-tabs em{font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-left:6px;background:#22304d;color:#e2c27e;padding:2px 6px;border-radius:4px}
+.qd-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:18px;padding:16px 18px 18px}
+.qd .mt{margin-top:14px}
+.qd-modes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.qd-modes li{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#0f1a31;border:1px solid #1f2b47;border-radius:10px;padding:9px 12px;font-size:14px}
+.qd-modes b{font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;padding:4px 7px;border-radius:5px;white-space:nowrap}
+.m-run{background:#12341f;color:#7ee2a0}.m-plan{background:#1f2a44;color:#b6c4e4}.m-roe{background:#3b2f12;color:#f3d27a}.m-never{background:#3a1820;color:#ff9aa8}.m-next{background:#22304d;color:#e2c27e}
+.qd-pil{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.qd-pil li{position:relative;display:flex;gap:8px;align-items:center;font-size:13.5px;padding:7px 10px;border-radius:9px;background:#0f1a31;overflow:hidden}
+.qd-pil span{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}
+.qd-pil i{position:absolute;left:0;bottom:0;height:2px;width:100%;background:#4ade80;transform-origin:0 50%;transform:scaleX(0)}
+.qd.run .qd-pil i{animation:qfill .9s var(--d) cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes qfill{to{transform:scaleX(1)}}
+.qd-find{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.qd-find li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;background:#0f1a31;border:1px solid #1f2b47;border-left:3px solid #4b5670;border-radius:10px;padding:10px 12px;font-size:14px}
+.qd-find code{font:500 12px "JetBrains Mono",monospace;color:#8ea0c0}.qd-find b{font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.qd-find em{grid-column:2/4;font-style:normal;font-size:12.5px;color:#8ea0c0}
+.sev-critical{border-left-color:#ff5c7a!important}.sev-critical b{color:#ff9aa8}.sev-high{border-left-color:#f59e0b!important}.sev-high b{color:#f3d27a}
+.sev-medium{border-left-color:#60a5fa!important}.sev-medium b{color:#9cc4ff}.sev-low b{color:#93a0b8}
+.qd-verdict{margin-top:10px;display:flex;gap:12px;align-items:center;background:#3a1820;border:1px solid #5b1f2c;border-radius:12px;padding:12px 14px}
+.qd-verdict b{font:700 15px "JetBrains Mono",monospace;color:#fff;background:#b4233f;border-radius:6px;padding:5px 9px;letter-spacing:.06em;white-space:nowrap;flex:none}
+.qd-verdict span{font-size:14px;color:#f1d4da}
+.qd.is-pr .qd-find,.qd.is-pr .qd-verdict{opacity:.35}
+@media(max-width:860px){.gd-body{grid-template-columns:1fr}.gd-tg{border-right:0;border-bottom:1px solid #1d2943}.qd-grid{grid-template-columns:1fr}.gd-log li{grid-template-columns:76px 62px 1fr}}
+@media(prefers-reduced-motion:reduce){.qd.run .qd-pil i{animation:none;transform:none}}
+
+.dark{background:#08101f;color:#fff}.dark h1,.dark h2{color:#fff}.dark h1 em,.dark h2 em{color:#e2c27e}.dark .lead{color:#c3cad8}
+.ptop{padding:clamp(56px,8vw,110px) 0 clamp(40px,5vw,64px)}
+.kick{font:500 12px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#e2c27e;margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0 0}
+.stats div{background:#0e172b;border:1px solid #23304b;border-radius:16px;padding:16px 18px}.stats b{display:block;font:600 clamp(26px,3vw,40px) "Cinzel",serif;color:#e2c27e}.stats span{color:#c3cad8;font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chips span{font:500 12.5px "JetBrains Mono",monospace;border:1px solid #2d3b5a;color:#d6dbe6;border-radius:999px;padding:7px 11px}
+.sec{padding:clamp(56px,7vw,96px) 0}.sec h2{font-size:clamp(26px,3.2vw,44px);line-height:1.12;margin-bottom:14px}.sec .lead{margin-bottom:26px}
+.lt{background:#f6f3ec}.cr{background:#ece5d6}
+.flowwrap{background:#0b1222;border:1px solid #23304b;border-radius:20px;padding:clamp(12px,2vw,24px);overflow-x:auto}
+.flow{width:100%;min-width:900px;height:auto;display:block}
+.flow rect{fill:#0f1a31;stroke:#2d3b5a}.flow .hk rect{fill:#121f3b;stroke:#c9a45c}.flow text{fill:#c9d0de;font-size:14px;text-anchor:middle}
+.flow .h{fill:#fff;font-weight:600;font-size:15px;letter-spacing:.06em}.flow .k{fill:#e2c27e;font:600 13px "JetBrains Mono",monospace}.flow .s{fill:#8ea0c0;font-size:12.5px}.flow .go{fill:#7ee2a0;font:700 16px "JetBrains Mono",monospace}
+.flow .pulse{stroke-dasharray:24 900;animation:pulse 3.2s linear infinite;opacity:.9}
+@keyframes pulse{from{stroke-dashoffset:0}to{stroke-dashoffset:-924}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cards.two{grid-template-columns:1fr 1fr}.cards.four{grid-template-columns:repeat(4,1fr)}
+.card{background:#fffdf8;border:1px solid #ddd4c2;border-radius:18px;padding:20px 22px}.card small{font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#7a5c22}
+.card b{display:block;font:600 19px/1.3 "Cinzel",serif;letter-spacing:.03em;margin:6px 0 8px}.card p{margin:0;color:#4b5670;line-height:1.6}.card ul{margin:0;padding-left:18px;color:#22304a;line-height:1.7}
+.card.ink{background:#0f1d33;color:#fff;border-color:#0f1d33}.card.ink p,.card.ink ul{color:#d6dbe6}.card.ink small{color:#e2c27e}
+.code{background:#0b1222;color:#d6dbe6;border-radius:14px;padding:16px 18px;font:400 13.5px/1.7 "JetBrains Mono",monospace;white-space:pre-wrap;word-break:break-word;margin:0}
+.code .c{color:#7d8aa5}.code .t{color:#f3d27a}.code .r{color:#ff9aa8}
+.cat-f{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.cat-f button{all:unset;cursor:pointer;font-size:14px;padding:8px 13px;border-radius:999px;border:1px solid #c9bda4;background:#fffdf8}
+.cat-f button[aria-pressed="true"]{background:#0f1d33;color:#fff;border-color:#0f1d33}.cat-f button:focus-visible{outline:2px solid #7a5c22;outline-offset:2px}
+.tbl{overflow-x:auto;background:#fffdf8;border:1px solid #ddd4c2;border-radius:18px}
+.cat-t{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}.cat-t th,.cat-t td{text-align:left;padding:11px 14px;border-bottom:1px solid #ece5d6}
+.cat-t thead th{font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#7a5c22}
+.cat-t tr.grp th{background:#ece5d6;font-weight:600}.cat-t tr.grp span{font:500 12px "JetBrains Mono",monospace;color:#7a5c22;margin-left:6px}
+.cat-t td:first-child{font:500 13px "JetBrains Mono",monospace;color:#7a5c22;width:46px}
+.st{font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;padding:4px 8px;border-radius:5px}.st-live{background:#d9f2e1;color:#14532d}.st-v2{background:#e6e9f2;color:#2a3348}.st-part{background:#f6ead0;color:#7a5c22}
+.steps{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;counter-reset:s}.steps div{background:#0f1d33;color:#fff;border-radius:14px;padding:14px 12px;font-size:14px;position:relative}
+.steps div b{display:block;font-weight:600;margin-bottom:4px;color:#e2c27e}.steps div:not(:last-child):after{content:"\203A";position:absolute;right:-8px;top:40%;color:#7a5c22;font-size:20px}
+.mtx{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.mtx th,.mtx td{padding:11px 14px;border-bottom:1px solid #ece5d6;text-align:left}.mtx td b{font:600 12px "JetBrains Mono",monospace;padding:4px 7px;border-radius:5px}
+.mtx thead th{font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#7a5c22}
+.mtx .m-run{background:#d9f2e1;color:#14532d}.mtx .m-plan{background:#e6e9f2;color:#2a3348}.mtx .m-roe{background:#f6ead0;color:#7a5c22}.mtx .m-never{background:#fbe1e6;color:#8a1a2e}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}.tabs span{font:500 12.5px "JetBrains Mono",monospace;background:#fffdf8;border:1px solid #ddd4c2;border-radius:8px;padding:7px 10px}
+.pr{background:#fff;border:1px solid #d0d7de;border-radius:12px;overflow:hidden;font-family:-apple-system,"Segoe UI",sans-serif;color:#1f2328;max-width:760px}
+.pr-h{padding:12px 16px;border-bottom:1px solid #d0d7de;background:#f6f8fa;display:flex;gap:10px;align-items:center;font-size:14px}.pr-h b{font-weight:600}
+.pr-c{padding:14px 16px;font-size:14px;line-height:1.55;border-bottom:1px solid #d0d7de}.pr-c:last-child{border-bottom:0}
+.pr .x{color:#cf222e;font-weight:600}.pr .ok{color:#1a7f37;font-weight:600}.pr code{background:#eff1f3;border-radius:5px;padding:1px 5px;font-size:13px}
+.badge{display:inline-block;font:600 12px "JetBrains Mono",monospace;letter-spacing:.08em;background:#c9a45c;color:#121418;border-radius:5px;padding:4px 8px;vertical-align:middle;margin-left:8px}
+.pcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.dark .btn.ink{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+@media(max-width:980px){.stats,.cards,.cards.four{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:620px){.stats,.cards,.cards.two,.cards.four{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.steps div:after{display:none}}
+@media(prefers-reduced-motion:reduce){.flow .pulse{animation:none;opacity:0}}
+
+.hflow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.hflow div{background:#fffdf8;border:1px solid #ddd4c2;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.hflow small{font:500 12px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#7a5c22}.hflow b{font:600 17px "Jost",sans-serif}.hflow p{margin:0;color:#4b5670;font-size:14.5px;line-height:1.5}.hflow em{margin-top:auto;font:500 13px "JetBrains Mono",monospace;font-style:normal;color:#2f6f4f}
+.srcflow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.srcflow div{background:#0e172b;border:1px solid #23304b;border-radius:16px;padding:18px}
+.srcflow small{font:500 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#e2c27e}.srcflow b{display:block;color:#fff;font:600 17px "Jost",sans-serif;margin:6px 0 8px}.srcflow ul{margin:0;padding-left:18px;color:#c3cad8;line-height:1.6;font-size:14.5px}
+@media(max-width:980px){.hflow,.srcflow{grid-template-columns:1fr 1fr}}@media(max-width:620px){.hflow,.srcflow{grid-template-columns:1fr}}
+
+.vsort{margin-top:44px}
+.vs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.vs-head p{margin:0;color:#4b5670;max-width:640px;line-height:1.6}
+.vs-replay{all:unset;cursor:pointer;font:500 13px "JetBrains Mono",monospace;letter-spacing:.06em;border:1px solid #c9bda4;background:#fffdf8;border-radius:999px;padding:8px 14px;color:#22304a}
+.vs-replay:focus-visible{outline:2px solid #7a5c22;outline-offset:2px}
+.vs svg{width:100%;min-width:900px;height:auto;display:block}
+.vs .stg rect{fill:#0f1a31;stroke:#2d3b5a;transition:stroke .25s,fill .25s}.vs .stg.hot rect{stroke:#c9a45c;fill:#16233f}
+.vs text{font-family:"Jost",sans-serif;fill:#c9d0de;text-anchor:middle}
+.vs .k{font:600 12px "JetBrains Mono",monospace;fill:#e2c27e;letter-spacing:.08em}
+.vs .h{font-size:16px;font-weight:600;fill:#fff}.vs .s{font-size:12.5px;fill:#8ea0c0}
+.vs .trk{stroke:#2d3b5a;stroke-width:2;fill:none}
+.vs .run{stroke:#c9a45c;stroke-width:2;fill:none;stroke-dasharray:22 900;animation:vsp 3s linear infinite;opacity:.85}
+@keyframes vsp{from{stroke-dashoffset:0}to{stroke-dashoffset:-922}}
+.vs .bin rect{fill:#0f1a31;stroke-width:2}.vs .bin .n{font:700 30px "JetBrains Mono",monospace}
+.vs .bin .l{font-size:14px;font-weight:600;fill:#fff}
+.vs .tick{font:500 13px "JetBrains Mono",monospace;fill:#c9d0de;text-anchor:start}
+.vs .done{opacity:0;transition:opacity .5s}.vs .done.on{opacity:1}
+.vs .done rect{fill:#12341f;stroke:#2f8f5b}.vs .done text{fill:#7ee2a0;font:700 15px "JetBrains Mono",monospace}
+@media(prefers-reduced-motion:reduce){.vs .run{animation:none;opacity:0}}
+</style><!--seo--><link rel="canonical" href="https://www.pavelpravosud.com/hr-vetting.html"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%279%27 fill=%27%23C9A45C%27/%3E%3Cpath d=%27M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11%27 fill=%27none%27 stroke=%27%23121418%27 stroke-width=%272.7%27 stroke-linecap=%27round%27/%3E%3Ccircle cx=%2722.6%27 cy=%2723.2%27 r=%272.5%27 fill=%27%23121418%27/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><meta name="theme-color" content="#0f1d33"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:title" content="Match Vetting for HR · Pavel Pravosud"><meta property="og:description" content="AI screening for HR and staffing: every applicant checked in seconds against rules HR owns, quoted proof on every pass, four lanes and no auto-rejection, plus sourcing of jobs and candidates."><meta property="og:url" content="https://www.pavelpravosud.com/hr-vetting.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Pavel Pravosud"><meta property="og:image" content="https://www.pavelpravosud.com/assets/og.jpg"><meta property="og:image:alt" content="Match Vetting for HR · Pavel Pravosud"><meta property="og:locale" content="en_US"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Match Vetting for HR · Pavel Pravosud"><meta name="twitter:description" content="AI screening for HR and staffing: every applicant checked in seconds against rules HR owns, quoted proof on every pass, four lanes and no auto-rejection, plus sourcing of jobs and candidates."><meta name="twitter:image" content="https://www.pavelpravosud.com/assets/og.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Match Vetting for HR", "description": "AI screening for HR and staffing: every applicant checked in seconds against rules HR owns, quoted proof on every pass, four lanes and no auto-rejection, plus sourcing of jobs and candidates.", "url": "https://www.pavelpravosud.com/hr-vetting.html", "applicationCategory": "SecurityApplication", "operatingSystem": "Web", "author": {"@type": "Person", "@id": "https://www.pavelpravosud.com/#pavel", "name": "Pavel Pravosud", "url": "https://www.pavelpravosud.com/", "image": "https://www.pavelpravosud.com/assets/og.jpg", "jobTitle": "AI product leader, mentor and lecturer", "description": "Designs and ships AI platforms, agents, games, films and music, and helps companies adopt AI.", "sameAs": ["https://www.linkedin.com/in/pavel-pravosud", "https://www.youtube.com/@PavelPravosud", "https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g", "https://music.apple.com/us/artist/pavel-pravosud/6822863177", "https://github.com/pavelpravosud", "https://www.instagram.com/pavel.pravosud/"], "knowsAbout": ["AI transformation", "AI agents", "Claude plugins", "Agentic Operating System", "Product management", "Marketing automation"]}, "offers": {"@type": "Offer", "availability": "https://schema.org/InStock", "url": "https://www.pavelpravosud.com/#contact"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pavelpravosud.com/"}, {"@type": "ListItem", "position": 2, "name": "Match Vetting for HR", "item": "https://www.pavelpravosud.com/hr-vetting.html"}]}</script><!--/seo-->
+<style id="mnav-css">
+.mbtn{display:none}
+@media(max-width:1180px){
+.mbtn{all:unset;box-sizing:border-box;position:fixed;top:max(10px,env(safe-area-inset-top));right:14px;z-index:95;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;cursor:pointer;background:rgba(15,29,51,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 24px -10px rgba(0,0,0,.5),0 0 0 1px rgba(226,194,126,.45);-webkit-tap-highlight-color:transparent}
+.mbtn:focus-visible{outline:2px solid #e2c27e;outline-offset:3px}
+.mbtn i{position:absolute;left:14px;right:14px;height:2px;border-radius:2px;background:#f6f3ec;transition:transform .3s,opacity .2s}
+.mbtn i:nth-child(1){top:16px}.mbtn i:nth-child(2){top:22px}.mbtn i:nth-child(3){top:28px}
+.mopen .mbtn i:nth-child(1){transform:translateY(6px) rotate(45deg)}.mopen .mbtn i:nth-child(2){opacity:0}.mopen .mbtn i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.pnav .links,.snav .links,.stage .nav .links{display:none!important}
+.pnav,.snav{padding-right:74px!important}
+.pnav .logo span,.snav .logo span{white-space:nowrap}
+.pnav .btn,.snav .btn{white-space:nowrap;padding:9px 16px!important;font-size:14px!important}
+.stage .nav .btn{display:none!important}
+}
+@media(max-width:420px){.pnav .btn,.snav .btn{display:none!important}}
+.msheet{position:fixed;inset:0;z-index:94;background:#0b1322;color:#f6f3ec;display:flex;flex-direction:column;padding:calc(max(10px,env(safe-area-inset-top)) + 64px) 22px calc(24px + env(safe-area-inset-bottom));overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .28s,transform .28s,visibility 0s .28s}
+.mopen .msheet{opacity:1;visibility:visible;transform:none;transition:opacity .28s,transform .28s}
+.mopen{overflow:hidden}
+.msheet .mk{font:500 12px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#e2c27e;margin:0 0 10px}
+.msheet nav{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.msheet nav a{display:flex;flex-direction:column;gap:3px;padding:14px 14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:#fff;text-decoration:none;font:600 17px "Jost",sans-serif;min-height:48px}
+.msheet nav a small{font:400 13px/1.3 "Jost",sans-serif;color:#9aa6bd}
+.msheet nav a:active{background:rgba(226,194,126,.16)}
+.msheet .mp{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.msheet .mp a{padding:11px 15px;border-radius:999px;border:1px solid rgba(226,194,126,.45);color:#e2c27e;text-decoration:none;font:500 15px "Jost",sans-serif}
+.msheet .mc{margin-top:auto;padding-top:22px;display:flex;flex-direction:column;gap:10px}
+.msheet .mc a{display:flex;justify-content:center;align-items:center;min-height:52px;border-radius:999px;text-decoration:none;font:600 16px "Jost",sans-serif}
+.msheet .mc .g{background:linear-gradient(135deg,#e2c27e,#c9a45c);color:#121418}.msheet .mc .o{border:1px solid rgba(255,255,255,.35);color:#fff}
+.msheet .cp{margin:16px 0 0;font-size:13px;color:#7f8aa3;text-align:center}
+@media(max-width:340px){.msheet nav{grid-template-columns:1fr}}
+@media(min-width:1181px){.msheet{display:none}}
+</style>
+</head><body>
+<nav class="snav"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="index.html#work">Work</a><a href="index.html#plugins">AI OS</a><a href="guardrails.html">Guardrails</a><a href="qa-engine.html">QA engine</a><a href="synopton.html">Synopton</a><a href="index.html#reels">Marketing</a><a href="index.html#games">Games</a><a href="index.html#music">Music</a><a href="index.html#career">Career</a><a href="index.html#services">Services</a><a href="index.html#academy">Mentoring</a></span><a class="btn gold sm" href="index.html#contact">Book a call</a></nav>
+<header class="dark ptop"><div class="wrap">
+  <p class="kick">Match Vetting · AI screening for HR</p>
+  <h1>Screen every applicant in seconds. <em>Keep every decision human.</em></h1>
+  <p class="lead">Match Vetting reads each CV and document against the job, turns free text into quoted facts, and checks them against rules your HR team owns. Clear fits go straight to the hiring manager, missing details are requested in one click, and recruiters only see the matches that need judgement, as a card they can decide in under a minute. With the sourcing add-on it also finds the open jobs and the candidates, so the whole funnel runs in one place.</p>
+  <div class="stats"><div><b>20 / 20</b><span>test-round applicants in the right lane</span></div><div><b>98.9%</b><span>precision on auto-forwarded matches</span></div><div><b>73%</b><span>interview rate on auto-forwarded matches</span></div><div><b>0</b><span>auto-rejections, by design</span></div></div>
+  <div class="chips"><span>EU AI Act high-risk ready</span><span>GDPR Art. 22</span><span>EN · DE · ES</span><span>REST API</span><span>Python and TypeScript SDKs</span><span>Web components</span><span>Signed webhooks</span><span>Any ATS or CRM</span></div>
+  <div class="pcta"><a class="btn gold" href="index.html#contact">Book an HR demo</a><a class="btn ink" href="#e2e">See the end-to-end flow</a></div>
+</div></header>
+<section class="sec lt"><div class="wrap"><h2>Why HR teams need it. <em>Screening is the bottleneck.</em></h2><p class="lead">Every recruiter repeats the same checks, CV after CV: licence, years, language, shifts, salary, start date. It is slow, it is inconsistent between people, and good applicants wait days for a reply. Rules alone flood the review queue, and a single "is this a fit?" prompt cannot explain its no. Match Vetting splits the work: a model only reads, rules decide, and a person stays on every judgement call.</p>
+<div class="cards four"><article class="card"><small>Speed</small><b>Seconds, not days</b><p>Target time to lane under 60 seconds, and a recruiter decision within 24 hours for the rest.</p></article><article class="card"><small>Consistency</small><b>Same rules for everyone</b><p>Versioned rule tables, owned by HR, with a reason code on every decision.</p></article><article class="card"><small>Volume</small><b>More matches, not fewer</b><p>No lane rejects. Clear fails are redirected to up to 3 jobs where the applicant passes.</p></article><article class="card"><small>Trust</small><b>Proof on every pass</b><p>No quote from the CV, no pass. Unknown is never treated as a fail.</p></article></div></div></section>
+<section class="sec cr"><div class="wrap"><h2>How it works. <em>A model reads, rules decide.</em></h2><p class="lead">Five steps run on every match. Only one uses a model, and only to read text; the decision comes from rules your team can see and change.</p><div class="hflow"><div><small>1 · event</small><b>Match created</b><p>Applies, or accepts an invite</p><em>instant</em></div><div><small>2 · code</small><b>Assemble and redact</b><p>Profile, CV, documents, job; personal data removed</p><em>under 1 s</em></div><div><small>3 · small model</small><b>Read</b><p>Free text into quoted facts. No quote, no value</p><em>2-5 s</em></div><div><small>4 · rules</small><b>Check</b><p>Pass, near-miss, fail or unknown, from a table HR owns</p><em>under 0.1 s</em></div><div><small>5 · formula</small><b>Fit and route</b><p>Schedule, commute, salary, start date, each with a reason</p><em>under 0.1 s</em></div></div>
+<h2 style="margin-top:44px">Four lanes. <em>Nobody rejected by a robot.</em></h2><div class="cards four"><article class="card" style="border-top:4px solid #2f8f5b"><small>Lane 1</small><b>Auto-forward</b><p>Every check passes on quoted proof.</p></article><article class="card" style="border-top:4px solid #c9a45c"><small>Lane 2</small><b>Ask the candidate</b><p>Only a document or detail is missing.</p></article><article class="card" style="border-top:4px solid #3f6fb5"><small>Lane 3</small><b>Recruiter decides</b><p>Near-miss that needs judgement.</p></article><article class="card" style="border-top:4px solid #8a5a9e"><small>Lane 4</small><b>Confirm and redirect</b><p>Clear fail, offered up to 3 better jobs.</p></article></div><div class="vsort"><div class="vs-head"><p><b>Watch a test round.</b> 20 applicants for an ICU nurse role run through the five steps and land in a lane. Same split as the live test: 5 forwarded, 4 asked for one document, 7 for a recruiter, 4 redirected. None rejected.</p><button class="vs-replay" type="button" id="vsReplay">&#8635; Replay</button></div>
+<div class="flowwrap vs" id="vsBox"><svg viewBox="0 0 1200 470" role="img" aria-labelledby="vsT"><title id="vsT">Animated test round: 20 applicants pass five vetting steps and are sorted into four lanes, 5 auto-forward, 4 ask the candidate, 7 recruiter decides, 4 confirm and redirect, with no rejections</title>
+<path class="trk" d="M20 150H1150V250H210"/><path class="run" d="M20 150H1150V250H210"/>
+<g id="vsStages"></g><g id="vsBins"></g><g id="vsDots"></g>
+<text class="tick" id="vsTick" x="40" y="306">Starting test round...</text>
+<g class="done" id="vsDone"><rect x="860" y="282" width="300" height="38" rx="10"/><text x="1010" y="307">20 / 20 in the right lane</text></g>
+</svg></div></div></div></section>
+<section class="sec lt"><div class="wrap"><h2>Results. <em>Measured, not promised.</em></h2><p class="lead">Live test round: an ICU nurse role, 20 fictional applicants with real-looking CVs, a hidden answer key. The plugin put all 20 in the right lane. On a larger synthetic set of 600 labelled matches:</p>
+<div class="stats"><div><b>16%</b><span>auto-forwarded on day one</span></div><div><b>98.9%</b><span>precision on 92 judged auto-forwards</span></div><div><b>73% vs 47%</b><span>interview rate: auto lane vs recruiter-sent</span></div><div><b>0 in 240</b><span>identity swaps that changed a lane</span></div></div>
+<p class="lead" style="margin-top:22px">These numbers are synthetic. Real accuracy is proven on your own decisions: each role family runs in shadow mode first, then assist, and auto-forward only unlocks at 98% precision on 50 or more judged matches. If precision drops, it falls back to assist by itself.</p></div></section>
+<section class="sec cr"><div class="wrap"><h2>KPIs you track. <em>One north star, three layers.</em></h2>
+<div class="cards"><article class="card ink"><small>North star</small><b>Processed matches per week</b><p>Above the pre-launch baseline, every week.</p></article><article class="card"><small>Business impact</small><b>Hiring outcomes</b><ul><li>Matches sent to hiring managers per week</li><li>Acceptance and interview rate by lane</li><li>Match to manager: median and p90</li><li>Placements per week</li></ul></article><article class="card"><small>Efficiency</small><b>Recruiter time</b><ul><li>Auto-forward rate</li><li>Screener minutes per match</li><li>Recruiter time to decision, p90 under 24 h</li><li>Review share vs your own borderline rate</li></ul></article></div>
+<div class="cards" style="margin-top:16px"><article class="card"><small>System health</small><b>Always visible</b><ul><li>Time to lane, p95 under 60 s</li><li>Manual fallback under 1%</li><li>Unknown-field rate and lane drift</li><li>Model cost per match, in cents</li></ul></article><article class="card"><small>Fairness</small><b>Release blockers</b><ul><li>Identity never moves a lane</li><li>Parity gap over 10 points goes to review</li><li>Personal data removed before reading, in EN, DE and ES</li></ul></article><article class="card"><small>Audit</small><b>Every decision explained</b><ul><li>Append-only decision log with versions</li><li>Reason code on every lane</li><li>Built for EU AI Act duties in hiring: human oversight, logs, explanations</li></ul></article></div></div></section>
+<section class="sec lt"><div class="wrap"><h2>Automations. <em>The busywork runs itself.</em></h2>
+<div class="cards"><article class="card"><small>Ask the candidate</small><b>One-click requests</b><p>Missing licence, language level or start date: the applicant gets a short request in their language, and the match re-runs when it arrives.</p></article><article class="card"><small>Recruiter cards</small><b>Briefs written for you</b><p>A larger model words the near-miss brief for the recruiter and the note to the hiring manager, in EN, DE or ES, without changing the facts.</p></article><article class="card"><small>Redirect</small><b>Keep good people</b><p>A clear fail is matched against your other open roles and offered up to 3 where the applicant passes.</p></article><article class="card"><small>Hand-off</small><b>Straight into your ATS</b><p>Signed webhooks and a REST API push lanes, cards and decisions to your ATS, CRM or Slack.</p></article><article class="card"><small>Calibration</small><b>Learns from your team</b><p>Every recruiter decision is logged and used to tune thresholds, per role family, with fairness tests on each change.</p></article><article class="card"><small>Embed</small><b>Inside your tools</b><p>Ready web components for a queue, a card and a match badge drop into any admin panel or careers site.</p></article></div></div></section>
+<section class="sec dark" id="e2e"><div class="wrap"><h2>End to end. <em>Find the jobs, find the people, vet them.</em></h2><p class="lead">The sourcing add-on turns screening into a full funnel. It runs on the same scraping engine that powers my own daily job search across LinkedIn, Indeed and company career pages.</p>
+<div class="srcflow"><div><small>Source jobs</small><b>Open roles found for you</b><ul><li>LinkedIn and Indeed public listings</li><li>Greenhouse, Lever, Ashby, Workable, Personio, Teamtailor and company career pages</li><li>De-duplicated, tagged by title, country, seniority and remote type</li></ul></div>
+<div><small>Source candidates</small><b>People found for every role</b><ul><li>Your own talent pool and past applicants first</li><li>Public profiles on professional networks and job boards</li><li>Consent-first outreach with an opt-out in every message</li></ul></div>
+<div><small>Vet</small><b>Four lanes, quoted proof</b><ul><li>Every sourced candidate goes through the same rules</li><li>Gaps requested automatically</li><li>Recruiters see only judgement calls</li></ul></div>
+<div><small>Hand off and learn</small><b>Into your ATS</b><ul><li>Cards, notes and webhooks</li><li>Outcomes feed calibration</li><li>Daily report of what moved</li></ul></div></div>
+<div class="cards two" style="margin-top:22px"><article class="card ink"><small>Staffing agencies and RPO</small><b>More placements per recruiter</b><ul><li>Fill your pipeline from public jobs and candidates daily</li><li>Send clear fits to clients the same day</li><li>Redirect near-misses to your other open roles</li></ul></article><article class="card"><small>In-house HR</small><b>Faster, fairer hiring</b><ul><li>Same checks for every applicant, with proof</li><li>Recruiters spend time on people, not on CV checklists</li><li>Audit trail ready for works councils and the EU AI Act</li></ul></article></div>
+<div class="pcta"><a class="btn gold" href="index.html#contact">Book an HR demo</a><a class="btn ink" href="index.html#plugins">See all my plugins</a></div></div></section>
+<p class="pfoot">© 2026 Pavel Pravosud. All rights reserved.</p>
+<button class="mbtn" id="mbtn" type="button" aria-controls="msheet" aria-expanded="false" aria-label="Open menu"><i></i><i></i><i></i></button><div class="msheet" id="msheet" aria-hidden="true" role="dialog" aria-label="Site menu"><p class="mk">Pavel Pravosud · menu</p><nav><a href="index.html#work">Work<small>Products and platforms</small></a><a href="index.html#plugins">AI OS<small>Claude apps, plugins and skills</small></a><a href="index.html#maestrola">Maestrola<small>Every AI, one chat</small></a><a href="index.html#trust">AI Trust<small>Guardrails and QA engine</small></a><a href="index.html#hr-vetting">HR<small>AI screening and sourcing</small></a><a href="index.html#technology">Technology<small>Robotics, AI and Synopton</small></a><a href="index.html#reels">Marketing<small>Reels on autopilot</small></a><a href="index.html#showing">Films<small>Shorts, trailers, music videos</small></a><a href="index.html#games">Games<small>Play from a link</small></a><a href="index.html#music">Music<small>Original songs</small></a><a href="index.html#career">Career<small>24 years of product leadership</small></a><a href="index.html#services">Services<small>Work with me</small></a><a href="index.html#academy">Mentoring<small>Lectures and AI courses</small></a></nav><div class="mp"><a href="guardrails.html">Guardrails</a><a href="qa-engine.html">QA engine</a><a href="synopton.html">Synopton</a><a href="hr-vetting.html">Match Vetting</a><a href="work.html">All 17 products</a></div><div class="mc"><a class="g" href="index.html#contact">Book a call</a><a class="o" href="https://www.linkedin.com/in/pavel-pravosud" rel="noopener">LinkedIn</a></div><p class="cp">© 2026 Pavel Pravosud. All rights reserved.</p></div><script>(function(){var b=document.getElementById('mbtn'),s=document.getElementById('msheet');if(!b||!s)return;var d=document.documentElement;
+function set(o){d.classList.toggle('mopen',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');s.setAttribute('aria-hidden',o?'false':'true');if(o){var f=s.querySelector('a');f&&f.focus({preventScroll:true})}}
+b.addEventListener('click',function(){set(!d.classList.contains('mopen'))});
+s.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&d.classList.contains('mopen')){set(false);b.focus()}});
+addEventListener('resize',function(){if(innerWidth>1180)set(false)});
+var v=document.getElementById('views');if(v)v.addEventListener('click',function(e){if(e.target.closest('button')&&innerWidth<=820&&scrollY>0&&scrollY<innerHeight*2)setTimeout(function(){scrollTo({top:0,behavior:'smooth'})},60)})})();</script>
+<script>(function(){var NS="http://www.w3.org/2000/svg",box=document.getElementById("vsBox");if(!box)return;
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function tx(p,x,y,c,s){var e=el("text",{x:x,y:y,"class":c},p);e.textContent=s;return e}
+var st=[["1 \u00b7 EVENT","Match created","applies or accepts"],["2 \u00b7 CODE","Assemble, redact","personal data out"],["3 \u00b7 SMALL MODEL","Read","quoted facts only"],["4 \u00b7 RULES","Check","table HR owns"],["5 \u00b7 FORMULA","Fit and route","each with a reason"]];
+var sg=document.getElementById("vsStages"),sx=[75,290,505,720,935],stg=[];
+st.forEach(function(s,i){var g=el("g",{"class":"stg"},sg);el("rect",{x:sx[i],y:30,width:190,height:88,rx:14},g);tx(g,sx[i]+95,56,"k",s[0]);tx(g,sx[i]+95,82,"h",s[1]);tx(g,sx[i]+95,104,"s",s[2]);stg.push(g)});
+var L=[{n:"Auto-forward",c:"#2f8f5b",x:95},{n:"Ask the candidate",c:"#c9a45c",x:355},{n:"Recruiter decides",c:"#3f6fb5",x:615},{n:"Confirm and redirect",c:"#8a5a9e",x:875}];
+var bg=document.getElementById("vsBins"),cnt=[];
+L.forEach(function(l){var g=el("g",{"class":"bin"},bg);el("rect",{x:l.x,y:340,width:230,height:110,rx:14,stroke:l.c},g);var n=tx(g,l.x+115,392,"n","0");n.style.fill=l.c;tx(g,l.x+115,424,"l",l.n);cnt.push(n)});
+var why=["all checks pass on quoted proof","licence on file, 4 yrs ICU, forwarded","one certificate missing, one-click request sent","start date unknown, candidate asked","near-miss: 2 of 3 years ICU","night-shift preference, recruiter judges","no ICU licence, 3 better-fit jobs offered"];
+var lane=[0,2,1,2,3,0,2,1,2,0,3,2,1,0,2,3,1,2,0,3];
+var dots=document.getElementById("vsDots"),tick=document.getElementById("vsTick"),done=document.getElementById("vsDone"),raf,t0,parts=[];
+var P1=[[20,150],[1090,150],[1090,250]];
+function reasonFor(k){return k==0?why[Math.random()<.5?0:1]:k==1?why[Math.random()<.5?2:3]:k==2?why[Math.random()<.5?4:5]:why[6]}
+function reset(){cancelAnimationFrame(raf);while(dots.firstChild)dots.removeChild(dots.firstChild);cnt.forEach(function(c){c.textContent="0"});done.classList.remove("on");parts=lane.map(function(k,i){var g=el("g",{},dots),c=el("circle",{r:10,fill:"#5a6782",stroke:"#0b1222","stroke-width":2,cx:-30,cy:150},g),t=el("text",{x:-30,y:154,"font-size":9,"font-weight":700,fill:"#fff"},g);t.textContent=i+1<10?"0"+(i+1):""+(i+1);return{g:g,c:c,t:t,k:k,s:i*520,done:false,col:false}})}
+function pos(u,k){var a=1070+20,tx=L[k].x+115,seg=[[20,150,1150,150],[1150,150,1150,250],[1150,250,tx,250],[tx,250,tx,330]];var len=seg.map(function(s){return Math.abs(s[2]-s[0])+Math.abs(s[3]-s[1])}),tot=len.reduce(function(a,b){return a+b}),d=u*tot;for(var i=0;i<4;i++){if(d<=len[i]||i==3){var f=len[i]?Math.min(d/len[i],1):1,s=seg[i];return[s[0]+(s[2]-s[0])*f,s[1]+(s[3]-s[1])*f,u]}d-=len[i]}}
+function frame(now){if(!t0)t0=now;var e=now-t0,all=true,hot=[0,0,0,0,0];parts.forEach(function(p,i){var u=(e-p.s)/4200;if(u<0){all=false;return}if(u>=1){u=1;if(!p.done){p.done=true;var n=cnt[p.k];n.textContent=+n.textContent+1;p.g.style.opacity=.0}}else all=false;var q=pos(u,p.k),x=q[0],y=q[1];p.c.setAttribute("cx",x);p.c.setAttribute("cy",y);p.t.setAttribute("x",x);p.t.setAttribute("y",y+3.5);if(y==150){for(var j=0;j<5;j++)if(x>sx[j]&&x<sx[j]+190)hot[j]=1}
+if(!p.col&&x>720+95&&y==150){p.col=true;p.c.setAttribute("fill",L[p.k].c);tick.textContent="Applicant "+p.t.textContent+" \u2192 "+L[p.k].n+": "+reasonFor(p.k)}});
+stg.forEach(function(g,j){g.classList.toggle("hot",!!hot[j])});
+if(all){done.classList.add("on");tick.textContent="Round done in seconds. Every lane has a reason; nobody was rejected.";stg.forEach(function(g){g.classList.remove("hot")});window.__vsT=setTimeout(play,5000);return}raf=requestAnimationFrame(frame)}
+function finalState(){reset();parts.forEach(function(p){p.g.style.opacity=0});var c=[0,0,0,0];lane.forEach(function(k){c[k]++});cnt.forEach(function(n,i){n.textContent=c[i]});done.classList.add("on");tick.textContent="20 applicants sorted: 5 forwarded, 4 asked, 7 to a recruiter, 4 redirected."}
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,started=false;
+function play(){if(reduce){finalState();return}if(!document.body.contains(box))return;reset();t0=0;raf=requestAnimationFrame(frame)}
+document.getElementById("vsReplay").addEventListener("click",function(){clearTimeout(window.__vsT);play()});
+if("IntersectionObserver"in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!started){started=true;play()}})},{threshold:.35}).observe(box)}else play();
+finalState();})();</script></body></html>
