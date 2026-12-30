@@ -590,13 +590,26 @@ img{display:block;max-width:100%}a{color:inherit}
 @media(min-width:1181px){.msheet{display:none}}
 </style>
 <link rel="stylesheet" href="assets/js/wb-moves.css">
-</head>
+<style>
+.hca{background:#f6f3ec;padding:clamp(70px,9vw,120px) 0;border-top:1px solid #e4dccb}
+.hca h2{margin:0}.hca h2 em{font-style:normal;color:#7a5c22}
+.hca-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(22px,3vw,44px);align-items:center;margin-top:30px}
+.hca-vid{position:relative;display:block;border-radius:18px;overflow:hidden;box-shadow:0 34px 70px -36px rgba(15,29,51,.55);aspect-ratio:16/9;background:#0b1222}
+.hca-vid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.hca-vid:hover img{transform:scale(1.03)}
+.hca-vid span{position:absolute;left:18px;bottom:18px;background:rgba(11,18,34,.82);color:#fff;border-radius:999px;padding:10px 16px;font-weight:600;font-size:15px}
+.hca p.l{font-size:17.5px;line-height:1.6;color:#4b5670;margin:0 0 18px}
+.hca-n{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 18px}
+.hca-n div{background:#fffdf8;border:1px solid #ddd4c2;border-radius:14px;padding:14px 16px}
+.hca-n b{display:block;font:600 clamp(22px,2.4vw,30px) "Cinzel",serif;color:#7a5c22}.hca-n span{font-size:14.5px;color:#4b5670}
+.hca small.w{display:block;color:#7a5c22;font-size:14px;margin:0 0 18px}
+@media(max-width:900px){.hca-grid{grid-template-columns:1fr}}
+</style></head>
 <body>
 <main class="stage" id="stage" data-view="h4">
 
 <!-- 1 LIVE BUILD -->
 <section class="hero h1" id="h1" aria-label="Hero view: Live build">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#healthcare">Healthcare</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="grid">
     <div>
       <span class="tag"><b></b>Head of AI Product · building right now</span>
@@ -621,7 +634,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 2 ORBIT -->
 <section class="hero h2" id="h2" aria-label="Hero view: Orbit">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#healthcare">Healthcare</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="ring" aria-hidden="true"><div class="rot" id="rot"></div></div>
   <canvas id="cv" aria-label="Pavel Pravosud, written in particles"></canvas>
   <div class="front">
@@ -635,7 +648,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 3 AGENT ROOM -->
 <section class="hero h3" id="h3" aria-label="Hero view: Agent room">
-  <nav class="nav" style="font-family:Space Grotesk"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav" style="font-family:Space Grotesk"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#healthcare">Healthcare</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="grid">
     <div>
       <span class="eyebrow">LIVE · THE TEAM BEHIND EVERY LAUNCH</span>
@@ -653,7 +666,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <!-- 4 PREMIERE -->
 <section class="hero h4 on" id="h4" aria-label="Hero view: Premiere">
-  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
+  <nav class="nav"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><span class="links"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#trust">AI Trust</a><a href="#healthcare">Healthcare</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#showing">Films</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></span><a class="btn ghost" style="padding:10px 18px;font-size:14px" href="#contact">Book a call</a></nav>
   <div class="scr" id="scr"><video muted playsinline preload="auto"></video><video muted playsinline preload="none"></video><div class="flashc" id="flashc"></div></div>
   <div class="scrim"></div><div class="grain"></div><div class="leak"></div>
   <div class="inner">
@@ -678,7 +691,7 @@ img{display:block;max-width:100%}a{color:inherit}
 
 <div class="pg" id="pg">
   <a class="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#maestrola">Maestrola</a><a href="#trust">AI Trust</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#career">Career</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
+  <header class="pnav" data-wb-nav data-wb-nav-threshold="200"><a class="logo" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#C9A45C"/><path d="M11 24.5V8h6.6a5.1 5.1 0 0 1 0 10.2H11" fill="none" stroke="#121418" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.6" cy="23.2" r="2.5" fill="#121418"/></svg><span>Pavel Pravosud</span></a><nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#plugins">AI OS</a><a href="#maestrola">Maestrola</a><a href="#trust">AI Trust</a><a href="#healthcare">Healthcare</a><a href="#hr-vetting">HR</a><a href="#technology">Tech</a><a href="#reels">Marketing</a><a href="#unreal">Games</a><a href="#music">Music</a><a href="#career">Career</a><a href="#services">Services</a><a href="/growth/">Growth</a><a href="#academy">Mentoring</a></nav><a class="btn gold sm" href="#contact">Book a call</a><span class="nav-progress" data-wb-nav-progress></span></header>
   <div class="strip" aria-hidden="true"><div class="track" id="strip"></div></div>
 
   <section class="wipe" id="work">
@@ -772,6 +785,21 @@ img{display:block;max-width:100%}a{color:inherit}
         <article><small>For corporates and regulated teams</small><b>Controls you can lock, prove and audit.</b><ul><li>Org-locked policy as code, hash-chained audit ledger, SIEM export</li><li>Maps to GDPR, EU AI Act, DORA, NIS2, SOC 2, ISO 27001 and 42001, PCI DSS 4.0, HIPAA</li><li>Evidence per requirement: OWASP WSTG, ASVS L2, LLM Top 10, WCAG 2.1 AA, RBAC matrix</li></ul></article>
       </div>
       <div class="tcta"><a class="btn gold" href="#contact">Book a Guardrails or QA demo</a><a class="btn ink" href="guardrails.html">Explore Guardrails</a><a class="btn ink" href="qa-engine.html">Explore the QA engine</a></div>
+    </div>
+  </section>
+  <section class="hca" id="healthcare" aria-labelledby="hca-title">
+    <div class="wrap">
+      <p class="eyebrow">For hospitals, health tech and life sciences</p>
+      <h2 id="hca-title">Healthcare AI. <em>Three diagnosis pipelines, tested on 94 real cases.</em></h2>
+      <div class="hca-grid">
+        <a class="hca-vid" href="healthcare-ai.html#video"><img src="assets/healthcare/poster.jpg" alt="Healthcare AI benchmark walkthrough video" loading="lazy" width="1280" height="720"><span>&#9654; Watch the 9-minute walkthrough</span></a>
+        <div>
+          <p class="l">I built three configurable diagnosis pipelines on leading commercial AI models and tested them on published patient cases they could not have seen. Every answer, every miss and every source is published, with the results in the HL7 FHIR hospital format and patient privacy built in.</p>
+          <div class="hca-n"><div><b>82 of 94</b><span>first diagnosis right, best pipeline</span></div><div><b>282</b><span>reports in HL7 FHIR</span></div></div>
+          <small class="w">Research only, not medical advice. Graded by AI judges, no doctor check yet.</small>
+          <a class="btn gold" href="healthcare-ai.html">See the benchmark</a>
+        </div>
+      </div>
     </div>
   </section>
   <section class="hrv" id="hr-vetting" aria-labelledby="hr-title">
@@ -1366,7 +1394,7 @@ show(ORDER.indexOf(start) > -1 ? start : 'h4');
     else{if(auto){clearTimeout(auto);auto=null}if(loaded)v.pause()}}
   addEventListener('scroll',tick,{passive:true});tick()})();
 </script>
-<button class="mbtn" id="mbtn" type="button" aria-controls="msheet" aria-expanded="false" aria-label="Open menu"><i></i><i></i><i></i></button><div class="msheet" id="msheet" aria-hidden="true" role="dialog" aria-label="Site menu"><p class="mk">Pavel Pravosud · menu</p><nav><a href="#work">Work<small>Products and platforms</small></a><a href="#plugins">AI OS<small>Claude apps, plugins and skills</small></a><a href="#maestrola">Maestrola<small>Every AI, one chat</small></a><a href="#trust">AI Trust<small>Guardrails and QA engine</small></a><a href="#hr-vetting">HR<small>AI screening and sourcing</small></a><a href="#technology">Technology<small>Robotics, AI and Synopton</small></a><a href="#skylinetwin">SkylineTwin<small>3D city twins with an AI analyst</small></a><a href="#reels">Marketing<small>Reels on autopilot</small></a><a href="#showing">Films<small>Shorts, trailers, music videos</small></a><a href="#games">Games<small>Play from a link</small></a><a href="#music">Music<small>Original songs</small></a><a href="#career">Career<small>24 years of product leadership</small></a><a href="#services">Services<small>Work with me</small></a><a href="#academy">Mentoring<small>Lectures and AI courses</small></a></nav><div class="mp"><a href="guardrails.html">Guardrails</a><a href="qa-engine.html">QA engine</a><a href="synopton.html">Synopton</a><a href="hr-vetting.html">Match Vetting</a><a href="unreal-havoc.html">Havoc UE5</a><a href="unreal-smoke-felt.html">Smoke & Felt</a><a href="unreal-ten-shots.html">Ten Shots</a><a href="unreal-block-rush.html">Block Rush</a><a href="work.html">All 17 products</a></div><div class="mc"><a class="g" href="#contact">Book a call</a><a class="o" href="https://www.linkedin.com/in/pavel-pravosud" rel="noopener">LinkedIn</a></div><p class="cp">© 2026 Pavel Pravosud. All rights reserved.</p></div><script>(function(){var b=document.getElementById('mbtn'),s=document.getElementById('msheet');if(!b||!s)return;var d=document.documentElement;
+<button class="mbtn" id="mbtn" type="button" aria-controls="msheet" aria-expanded="false" aria-label="Open menu"><i></i><i></i><i></i></button><div class="msheet" id="msheet" aria-hidden="true" role="dialog" aria-label="Site menu"><p class="mk">Pavel Pravosud · menu</p><nav><a href="#work">Work<small>Products and platforms</small></a><a href="#plugins">AI OS<small>Claude apps, plugins and skills</small></a><a href="#maestrola">Maestrola<small>Every AI, one chat</small></a><a href="#trust">AI Trust<small>Guardrails and QA engine</small></a><a href="#healthcare">Healthcare AI<small>Diagnosis benchmark, 94 cases</small></a><a href="#hr-vetting">HR<small>AI screening and sourcing</small></a><a href="#technology">Technology<small>Robotics, AI and Synopton</small></a><a href="#skylinetwin">SkylineTwin<small>3D city twins with an AI analyst</small></a><a href="#reels">Marketing<small>Reels on autopilot</small></a><a href="#showing">Films<small>Shorts, trailers, music videos</small></a><a href="#games">Games<small>Play from a link</small></a><a href="#music">Music<small>Original songs</small></a><a href="#career">Career<small>24 years of product leadership</small></a><a href="#services">Services<small>Work with me</small></a><a href="#academy">Mentoring<small>Lectures and AI courses</small></a></nav><div class="mp"><a href="healthcare-ai.html">Healthcare AI</a><a href="guardrails.html">Guardrails</a><a href="qa-engine.html">QA engine</a><a href="synopton.html">Synopton</a><a href="hr-vetting.html">Match Vetting</a><a href="unreal-havoc.html">Havoc UE5</a><a href="unreal-smoke-felt.html">Smoke & Felt</a><a href="unreal-ten-shots.html">Ten Shots</a><a href="unreal-block-rush.html">Block Rush</a><a href="work.html">All 17 products</a></div><div class="mc"><a class="g" href="#contact">Book a call</a><a class="o" href="https://www.linkedin.com/in/pavel-pravosud" rel="noopener">LinkedIn</a></div><p class="cp">© 2026 Pavel Pravosud. All rights reserved.</p></div><script>(function(){var b=document.getElementById('mbtn'),s=document.getElementById('msheet');if(!b||!s)return;var d=document.documentElement;
 function set(o){d.classList.toggle('mopen',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Close menu':'Open menu');s.setAttribute('aria-hidden',o?'false':'true');if(o){var f=s.querySelector('a');f&&f.focus({preventScroll:true})}}
 b.addEventListener('click',function(){set(!d.classList.contains('mopen'))});
 s.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
