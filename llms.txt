@@ -1,0 +1,43 @@
+# Pavel Pravosud
+
+> Head of AI Product, AI mentor and lecturer at Stravenford Academy. 24 years in product leadership, product organisations of up to 140 people, budgets up to €70M. He designed and built 17 AI products himself and sets up AI transformation for companies: agents, guardrails, audit trails and team training.
+
+Contact: pavel.pravosud.cpo@gmail.com · LinkedIn: https://www.linkedin.com/in/pavel-pravosud · Book a 30-minute AI transformation call: https://www.pavelpravosud.com/#contact
+
+## Services
+- [AI transformation](https://www.pavelpravosud.com/#services): maps where AI pays off in your workflows, builds the agents with guardrails and audit trails, and trains your people to run them.
+- [Done-for-you social media, reels and SEO from $490/month](https://www.pavelpravosud.com/growth/): Done-for-you social media management and SEO from $490 a month: up to 30 reels and 120 posts made and published on Instagram, TikTok, YouTube, Facebook and LinkedIn, plus Google and AI search optimisation. Free audit in 3 days.
+- [Mentoring and lectures](https://www.pavelpravosud.com/#academy): one-to-one mentoring on applied AI and courses at Stravenford Academy (five AI career paths, five certified levels).
+
+## Products and engines
+- [AI products and platforms portfolio](https://www.pavelpravosud.com/work.html): All 17 AI products and engines built by Pavel Pravosud, from Maestrola and Synopton to QA, HR screening and due diligence, with stack details.
+- [Healthcare AI diagnosis benchmark](https://www.pavelpravosud.com/healthcare-ai.html): Three AI diagnosis pipelines tested on 94 published patient cases, with the full report, sources and HL7 FHIR file. Research only, not medical advice.
+- [Synopton · Digital twins and computer vision](https://www.pavelpravosud.com/synopton.html): Synopton: live digital twins and computer vision for data centres, smart cities, factories, hotels and offshore energy. Seed round open.
+- [Maestrola Guardrails](https://www.pavelpravosud.com/guardrails.html): Maestrola Guardrails keeps every prompt, tool call and line of AI code inside policy: 34 controls mapped to GDPR, EU AI Act, DORA, NIS2 and ISO 42001.
+- [QA and Security Engine](https://www.pavelpravosud.com/qa-engine.html): Agentic QA and security testing for web and AI apps: 720+ test cases across 10 pillars, safe on production, with a board-ready go-live verdict.
+- [Match Vetting for HR](https://www.pavelpravosud.com/hr-vetting.html): AI screening for HR and staffing: every applicant checked in seconds against rules HR owns, quoted proof on every pass, four lanes and no auto-rejection, plus sourcing of jobs and candidates.
+- [Maestrola](https://www.maestrola.com/): multimodal AI orchestrator that picks the right model out of 500+ for each job, with guardrails and audit trail.
+
+## Games (Unreal Engine 5)
+- [Smoke & Felt · Unreal Engine 5 game](https://www.pavelpravosud.com/unreal-smoke-felt.html): Smoke & Felt, an Unreal Engine 5 8-ball pool game in a Gatsby-style private club, with real ball physics and a sharp AI opponent.
+- [Downtown Contract · Unreal Engine 5 game](https://www.pavelpravosud.com/unreal-downtown-contract.html): Downtown Contract, an Unreal Engine 5 third-person shooter: pick a contract, take cover, use silent takedowns, slow motion and 26 weapons.
+- [Ten Shots · Unreal Engine 5 game](https://www.pavelpravosud.com/unreal-ten-shots.html): Ten Shots, an Unreal Engine 5 sniper game on city rooftops: ten shots per mission, targets that fight back and a slow-motion bullet camera.
+- [Block Rush · Unreal Engine 5 game](https://www.pavelpravosud.com/unreal-block-rush.html): Block Rush, an Unreal Engine 5 top-down team shooter: pick a class, fight with three bots against four and use cover, cars and barriers to win.
+- [Havoc · Unreal Engine 5 game](https://www.pavelpravosud.com/unreal-havoc.html): Havoc, an Unreal Engine 5 third-person shooter in a realistic downtown: zombies walk, crawl and swarm, gunmen take cover, every weapon hits hard.
+
+## Browser games
+- [Courtyard Kings](https://www.pavelpravosud.com/game-courtyard-kings.html): An open-city action game: steal and drive cars, fly helicopters and small planes, take on boss missions and fight with street, taekwondo and MMA styles.
+- [Downtown Havoc](https://www.pavelpravosud.com/game-downtown-havoc.html): A browser third-person shooter in a small city centre: zombie waves, saws and swords next to pistols, sniper rifles and machine guns. Play free.
+- [Horde Rush](https://www.pavelpravosud.com/game-horde-rush.html): The game from the ads, for real: lead a squad down a zombie road, pick the gates that multiply it and blast through the horde to the boss. Play free.
+- [Lightfall](https://www.pavelpravosud.com/game-lightfall.html): A vertical 2D space shooter with a big arsenal, cinematic effects and tough, scary enemies that keep changing as you go deeper into the dark.
+- [Pulse Dash](https://www.pavelpravosud.com/game-pulse-dash.html): A rhythm runner set to its own soundtrack. Tap on the beat to jump the obstacles, hold to keep jumping and fly through the city of light.
+- [Skyline Ace](https://www.pavelpravosud.com/game-skyline-ace.html): A 3D air-combat game between skyscrapers. You fly a VTOL fighter through a small, detailed neon city at night and fight AI rival pilots and drones.
+- [Sweet Cascade](https://www.pavelpravosud.com/game-sweet-cascade.html): An easy-to-play match-3 puzzle on a candy road of levels, with the brightest fireworks I could build: every combo explodes into colour.
+
+## Optional
+- [Sitemap](https://www.pavelpravosud.com/sitemap.xml)
+- [YouTube](https://www.youtube.com/@PavelPravosud)
+- [GitHub](https://github.com/pavelpravosud)
+- [Spotify](https://open.spotify.com/artist/7GsxP1r9D0cukz1buDyn3g)
+
+© 2026 Pavel Pravosud. All rights reserved.
